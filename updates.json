@@ -1,5 +1,13 @@
 [
  {
+  "at": "2026-12-02T16:34:24.336Z",
+  "added": [
+   "alibaba/qwen3.5-omni-flash",
+   "alibaba/qwen3.5-omni-plus",
+   "zhipuai/glm-5.4"
+  ]
+ },
+ {
   "at": "2026-12-01T09:42:24.656Z",
   "added": [
    "alibaba/qwen-plus-character",
