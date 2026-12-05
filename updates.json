@@ -1,5 +1,11 @@
 [
  {
+  "at": "2026-12-05T02:45:20.831Z",
+  "added": [
+   "alibaba/qwen4-35b-a3b"
+  ]
+ },
+ {
   "at": "2026-12-04T10:29:48.995Z",
   "added": [
    "minimax/MiniMax-M4"
