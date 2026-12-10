@@ -425,7 +425,7 @@ function showDetail(key){
       <dt>컨텍스트</dt><dd>${fmtCtx(m.context)}${m.max_output?` (출력 최대 ${fmtCtx(m.max_output)})`:""}</dd>
       <dt>출시·갱신</dt><dd>${fmtDate(m.release)}${m.updated&&m.updated!==m.release?` · 갱신 ${fmtDate(m.updated)}`:""}</dd>
       <dt>학습 지식</dt><dd>${m.knowledge||"—"}</dd>
-      <dt>능력</dt><dd>${badges(m).join("")||"—"}</dd>
+      <dt>능력</dt><dd>${badges(m)||"—"}</dd>
       <dt>특기</dt><dd>${esc((m.description||"—"))}</dd>
       ${m.caution?`<dt>주의</dt><dd style="color:var(--red)">${esc(m.caution)}</dd>`:""}
       ${m.pop?`<dt>실사용량</dt><dd>${fmtTok(m.pop)} 토큰 (OpenRouter ${m.pop_rank}위 · ${m.pop_chg})</dd>`:""}
@@ -699,5 +699,34 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-basis]");i
 $("#q").addEventListener("input",e=>{st.q=e.target.value.trim();render();});
 let rt;window.addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(()=>{if(st.tab==="map")renderMap();},180);});
 </script>
+<!-- sj-tour: 사용법 안내 (공용 /tour/tour.js) -->
+<script>
+window.SJ_TOUR={key:'ai-model-map',
+page:()=>{if(document.querySelector('#detail .detail'))return 'detail';const b=document.querySelector('.tab[aria-selected="true"]');return b?b.dataset.t:'tasks'},
+pages:{
+tasks:{label:'① 작업별 추천',steps:[
+{sel:'#q',k:'검색',h:'모델 · 업체 검색',p:'모델이나 업체 이름(예: kimi, opus, deepseek)을 넣으면 모든 탭에서 걸러 봅니다.'},
+{sel:'.tab[data-t]',k:'탭',h:'다섯 가지 보기',p:'① 작업별 추천 · ② AI MODEL MAP · ③ 전체 비교 · ④ 업체별 · ⑤ 업데이트. 탭마다 처음 들어가면 짧은 안내가 나옵니다.'},
+{sel:'#pane .bar:has([data-basis])',k:'기준',h:'순위 기준',p:'성능(가격 제외) · 가성비 · 저렴한 순 · 인기(OpenRouter 실사용량) 중 무엇으로 줄 세울지 고릅니다. 버튼에 손가락·마우스를 올리면 설명이 나옵니다.'},
+{sel:'#pane .taskcard',k:'작업',h:'작업별 추천 카드',p:'코딩·글쓰기 등 작업마다 추천 1~3위와 그 외 모델입니다. 가격은 입력/출력 100만 토큰당 달러, \'실사용 %\'는 OpenRouter에서 그 작업에 실제 지출된 비중입니다.'},
+{sel:'#pane details.help',k:'기준',h:'추천 기준은?',p:'눌러서 펼치면 추천 방식(직접 정리한 큐레이션, 벤치마크 순위 아님)과 가격·실사용 % 뜻이 나옵니다.'}]},
+map:{label:'② AI MODEL MAP',steps:[
+{sel:'#pane .catrow',k:'분류',h:'분류 고르기',p:'작업 분류를 고르면 그 분류 모델만 지도로 그립니다.'},
+{sel:'#pane [data-mix]',k:'비용',h:'비용 기준',p:'입력(내가 보낸 글)과 출력(AI 답변) 비중을 내 작업에 맞게 고르면 그 비율로 실효단가를 다시 계산합니다.'},
+{sel:'#map',k:'지도',h:'모델 지도',p:'타일 크기 = 고른 순위 기준(기본 성능), 색 = 가격(초록 저렴 · 빨강 비쌈)입니다. 타일을 누르면 아래에 모델 상세가 열립니다. [범례 보기]로 자세한 설명을 봅니다.'}]},
+table:{label:'③ 전체 비교',steps:[
+{sel:'#pane [data-c]',k:'필터',h:'국가 · 조건 필터',p:'미국·중국·유럽·캐나다 업체별로 거르고, 오픈웨이트(직접 설치 가능)·추론 모델만 볼 수도 있습니다.'},
+{sel:'#pane .tbl-wrap',k:'표',h:'전체 모델 비교표',p:'제목 칸을 누르면 정렬됩니다. 컨텍스트(한 번에 넣을 수 있는 분량)·입출력 가격·출시일·능력 배지를 비교하고, 줄을 누르면 상세가 열립니다.'}]},
+prov:{label:'④ 업체별',steps:[
+{sel:'#pane .ctrybox',k:'업체',h:'국가 · 업체별 모델',p:'국가별로 업체를 묶어 최신 모델을 6개씩 보여 줍니다. 오른쪽은 출시일과 입력/출력 가격입니다. [+ N개 더 보기]로 나머지를 보고, 모델 줄을 누르면 상세가 열립니다.'}]},
+upd:{label:'⑤ 업데이트',steps:[
+{sel:'#pane',k:'신규',h:'최근 출시 모델',p:'출시일 기준 최근 모델 40개입니다. NEW는 30일 이내 출시입니다.'}]},
+detail:{label:'모델 상세',steps:[
+{sel:'#detail .detail h2',k:'상세',h:'모델 상세',p:'업체·국가와 한국어 설명, 강점 태그입니다.'},
+{sel:'#detail .kv',k:'스펙',h:'가격 · 컨텍스트 · 능력',p:'입력·출력 가격(100만 토큰당), 컨텍스트, 출시일, 학습 지식 시점, 능력 배지, 주의사항입니다. 다른 모델을 누르면 바뀝니다.'}]}
+}};
+</script>
+<script src="/tour/tour.js?v=1" defer></script>
+<!-- /sj-tour -->
 </body>
 </html>
