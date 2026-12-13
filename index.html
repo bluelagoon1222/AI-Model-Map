@@ -93,12 +93,13 @@ tr.click:hover td{background:#FAFBFD}
 .tile.dark{color:#0E1726;text-shadow:none}
 .tile.dark .t1,.tile.dark .t2{text-shadow:none}
 .tile.dark .t2{opacity:1;font-weight:700;color:#2C3745}
+.tile.dark{border-color:rgba(0,0,0,.18)}
 .tile .t1{font-weight:800;font-size:1em;line-height:1.2;word-break:keep-all;overflow-wrap:anywhere;overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;width:100%}
 .tile .t2{font-size:.64em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-variant-numeric:tabular-nums;width:100%;opacity:.92}
 .legend{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0 12px;font-size:14.5px;color:var(--sub)}
 .lgc{display:inline-flex;align-items:center;gap:5px;font-weight:700;font-size:14px;color:#39424F}
 .lgc i{width:14px;height:14px;border-radius:4px;display:inline-block;border:1px solid rgba(0,0,0,.12)}
-.legend .grad{width:200px;height:16px;border-radius:3px;background:linear-gradient(90deg,#4ADE80 0 20%,#BBF7D0 20% 40%,#CBD5E1 40% 60%,#FCA5A5 60% 80%,#EF4444 80% 100%)}
+.legend .grad{width:200px;height:16px;border-radius:3px;background:linear-gradient(90deg,#0F766E 0 20%,#6EE7B7 20% 40%,#FDE68A 40% 60%,#FB923C 60% 80%,#C2410C 80% 100%)}
 .catbox{border:1.5px solid var(--line);border-radius:14px;padding:12px 14px 6px;margin:16px 0 6px;background:#fff}
 .catrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .catdesc{font-size:15.5px;color:#39424F;background:#F5F8FC;border-left:4px solid var(--navy);border-radius:0 8px 8px 0;padding:9px 14px;margin:8px 0 6px}
@@ -115,7 +116,7 @@ tr.click:hover td{background:#FAFBFD}
 .lgd{font-size:14.5px;color:var(--sub);margin-top:4px;line-height:1.45}
 .lgbar{display:flex;align-items:center;gap:10px;margin-top:8px;font-size:15px;font-weight:800;color:#33405A;line-height:1.3}
 .lgbar i{font-style:normal;font-weight:700;font-size:13.5px;color:var(--sub)}
-.lgbar .grad{flex:1;width:auto;height:22px;border-radius:5px;background:linear-gradient(90deg,#4ADE80 0 20%,#BBF7D0 20% 40%,#CBD5E1 40% 60%,#FCA5A5 60% 80%,#EF4444 80% 100%)}
+.lgbar .grad{flex:1;width:auto;height:22px;border-radius:5px;background:linear-gradient(90deg,#0F766E 0 20%,#6EE7B7 20% 40%,#FDE68A 40% 60%,#FB923C 60% 80%,#C2410C 80% 100%)}
 .catdesc{animation:catIn .2s ease-out}
 @keyframes catIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 .arw{color:var(--orange);margin-right:7px;font-size:12px;vertical-align:2px}
@@ -293,12 +294,12 @@ function match(m){
 function renderTasks(){
   const HC=["#0B2D5B","#1D4E89","#0E6E5A","#8A3B12","#4A3B8C","#0F5B6B","#7A2E5A"];
   const html=D.tasks.map((t,ti)=>{
-    const all=sortByBasis(D.models.filter(m=>match(m)&&m.tasks&&m.tasks.includes(t.id)));
+    const all=sortByBasis(D.models.filter(m=>match(m)&&m.tasks&&m.tasks.includes(t.id)&&m.media_status!=="retired"));
     const picks=all.slice(0,3);
     const rest=all.slice(3,5);
     const row=(m,i)=>`<div class="pick">
       <div class="pk"><span class="rk">${i+1}위</span><b>${esc(m.name)}${isNew(m)?' <span class="tag n">NEW</span>':''}</b>
-      <span class="price">${fmtPrice(m.cost_in)} / ${fmtPrice(m.cost_out)} · ${fmtCtx(m.context)}</span></div>
+      <span class="price">${m.unit_price!=null?`${esc(m.unit_label||"단가")} ${fmtPrice(m.unit_price)}`:fmtPrice(m.cost_in)+" / "+fmtPrice(m.cost_out)} · ${fmtCtx(m.context)}</span></div>
       <div class="ko">${esc(m.ko||m.description||"설명 준비 중")}</div>
       <div class="tags">${badges(m,3)}${m.spend&&m.spend[t.id]!=null?`<span class="tag sp" data-tip="OpenRouter에서 이 작업에 실제로 지출된 비중">실사용 ${(m.spend[t.id]*100).toFixed(1)}%</span>`:""}<span class="tag">${esc(m.provider_label)}</span></div></div>`;
     const lead=(D.task_top&&D.task_top[t.id]&&D.task_top[t.id][0])||null;
@@ -308,13 +309,15 @@ function renderTasks(){
       ${rest.length?`<div class="bar" style="margin:8px 0 0"><span class="note">그 외</span></div>`+rest.map((m,i)=>row(m,i+3)).join(""):""}
       ${!all.length?`<div class="note">해당 모델 없음</div>`:""}</div></div>`;
   }).join("");
-  $("#pane").innerHTML=basisBar()+`<div class="bar" style="margin:6px 0 10px"><span class="note">가격은 <b>100만 <span class="tp" data-tip="AI가 글을 세는 단위. 한글 약 1,000토큰 ≈ A4 반 장~한 장">토큰</span>당 <span class="tp" data-tip="내가 보낸 글(질문+첨부 문서)에 대한 요금">입력</span> / <span class="tp" data-tip="AI가 쓴 답변에 대한 요금">출력</span></b> 달러입니다 · 같은 모델이 여러 작업에 걸쳐 나오는 것은 정상입니다</span></div><div class="grid tasks">${html}</div>
+  $("#pane").innerHTML=basisBar()+`<div class="bar" style="margin:6px 0 10px"><span class="note">가격은 <b>100만 <span class="tp" data-tip="AI가 글을 세는 단위. 한글 약 1,000토큰 ≈ A4 반 장~한 장">토큰</span>당 <span class="tp" data-tip="내가 보낸 글(질문+첨부 문서)에 대한 요금">입력</span> / <span class="tp" data-tip="AI가 쓴 답변에 대한 요금">출력</span></b> 달러입니다 · 이미지·영상 작업은 장당 / 10초당 가격으로 비교합니다 · 같은 모델이 여러 작업에 걸쳐 나오는 것은 정상입니다</span></div><div class="grid tasks">${html}</div>
   ${helpBox("추천 기준은 무엇인가요?", `<ul>
     <li>각 작업에 맞는 모델을 <b>직접 정리한 큐레이션</b>입니다. 벤치마크 점수 순위가 아닙니다.</li>
     <li>가격은 입력/출력 100만 토큰당 달러이고, 컨텍스트는 한 번에 넣을 수 있는 토큰 수입니다.</li>
     <li>같은 작업이라도 <b>품질 우선</b>이면 상단 모델, <b>대량·비용 우선</b>이면 하단 모델을 고르세요.</li>
     <li><b>실사용 %</b> = OpenRouter에서 그 작업에 지출된 금액 중 이 모델의 비중입니다(최근 30일). 우리 순위(성능·가성비)와는 별개의 <b>실제 시장 사용량</b> 지표입니다.</li>
-    <li>민감한 데이터라면 '오픈웨이트' 표시가 있는 모델을 자체 서버에 올리는 방법도 있습니다.</li></ul>`)}`;
+    <li>민감한 데이터라면 '오픈웨이트' 표시가 있는 모델을 자체 서버에 올리는 방법도 있습니다.</li>
+    <li><b>AI 비서</b>는 Muse, Pickle 같은 <b>앱이 아니라</b>, 그런 앱들의 기반이 되는 모델군입니다. 앱이 어떤 모델을 쓰는지는 공개된 경우에만 적습니다.</li>
+    <li><b>이미지·영상 가격</b>은 토큰 가격이 아니라 <b>장당(1K) / 10초당(720p)</b> 가격입니다. 종료된 모델(Sora 2, Imagen 4 등)은 참고용으로만 표시합니다.</li></ul>`)}`;
 }
 
 /* ---------- ② 업체별 ---------- */
@@ -421,8 +424,9 @@ function showDetail(key){
     <div class="ko" style="font-size:16.5px;margin-top:8px">${esc(m.ko||"한국어 설명 준비 중")}</div>
     ${m.strengths.length?`<div class="tags" style="margin-top:8px">${m.strengths.map(s=>`<span class="tag">${esc(s)}</span>`).join("")}</div>`:""}
     <dl class="kv">
-      <dt>입력 가격</dt><dd>${fmtPrice(m.cost_in)} / 1M 토큰</dd>
-      <dt>출력 가격</dt><dd>${fmtPrice(m.cost_out)} / 1M 토큰${m.cost_cache_read!=null?` · 캐시 읽기 ${fmtPrice(m.cost_cache_read)}`:""}</dd>
+      ${m.unit_price!=null?`<dt>단가</dt><dd>${esc(m.unit_label||"단가")} ${fmtPrice(m.unit_price)}${m.media_note?` · ${esc(m.media_note)}`:""}${m.media_source?` · <a href="${esc(m.media_source)}" target="_blank" rel="noopener">출처</a>`:""}</dd>`:`<dt>입력 가격</dt><dd>${fmtPrice(m.cost_in)} / 1M 토큰</dd>
+      <dt>출력 가격</dt><dd>${fmtPrice(m.cost_out)} / 1M 토큰${m.cost_cache_read!=null?` · 캐시 읽기 ${fmtPrice(m.cost_cache_read)}`:""}</dd>`}
+      ${m.media_status==="retired"?`<dt>상태</dt><dd style="color:var(--red)">종료된 모델입니다 (참고용)</dd>`:""}
       <dt>컨텍스트</dt><dd>${fmtCtx(m.context)}${m.max_output?` (출력 최대 ${fmtCtx(m.max_output)})`:""}</dd>
       <dt>출시·갱신</dt><dd>${fmtDate(m.release)}${m.updated&&m.updated!==m.release?` · 갱신 ${fmtDate(m.updated)}`:""}</dd>
       <dt>학습 지식</dt><dd>${m.knowledge||"—"}</dd>
@@ -466,8 +470,10 @@ const CATS=[
  {id:"writing", short:"문서", name:"문서 · 보고서", ex:"예: 회의록을 보고서로 정리, 제안서 초안, 한국어 문장 다듬기", f:m=>(m.tasks||[]).includes("writing")},
  {id:"research", short:"리서치", name:"리서치 · 분석", ex:"예: “이 시장 규모를 근거와 함께 조사해줘”, 경쟁사 비교, 논문 요약", f:m=>(m.tasks||[]).includes("research")},
  {id:"long", short:"긴문서", name:"긴 문서 · RAG", ex:"예: 300페이지 PDF를 통째로 넣고 질문, 사내 문서 검색, 계약서 여러 개 비교", f:m=>(m.tasks||[]).includes("long")},
- {id:"media", short:"이미지·영상", name:"이미지 · 영상 생성", ex:"예: 제품 사진을 광고 컷으로, 블로그 썸네일, 10초짜리 홍보 영상", f:m=>m.image_out||m.video_out},
- {id:"audio", short:"음성", name:"음성 · 오디오", ex:"예: 회의 녹음 요약, 실시간 통역, 음성 비서, 콜센터 상담 분석", f:m=>m.audio_in},
+ {id:"image", short:"이미지", name:"이미지 생성", ex:"예: 제품 사진을 광고 컷으로, 블로그 썸네일, 포스터", f:m=>m.image_out},
+ {id:"video", short:"영상", name:"영상 생성", ex:"예: 10초짜리 홍보 영상, 제품 시연 클립", f:m=>m.video_out},
+ {id:"voice", short:"음성생성", name:"음성 생성 · TTS", ex:"예: 영상 내레이션, 오디오북, 음성 비서 답변 읽기", f:m=>m.audio_out&&!/^lyria-/.test(m.id)},
+ {id:"listen", short:"음성입력", name:"음성 입력 · 이해", ex:"예: 회의 녹음 요약, 실시간 통역, 음성 메모 받아쓰기", f:m=>m.audio_in},
  {id:"vision", short:"PDF·이미지", name:"이미지 · PDF 이해", ex:"예: 스크린샷을 보고 화면 설명, 표가 든 스캔 문서 읽기, 차트 해석", f:m=>m.vision||m.pdf},
  {id:"open", short:"오픈소스", name:"오픈소스 · 자체 호스팅", ex:"예: 사내 서버에 직접 설치, 고객 데이터를 외부로 보내지 않고 처리", f:m=>m.open_weights},
  {id:"cheap", short:"대량", name:"대량 · 저비용 처리", ex:"예: 리뷰 1만 건 감정 분류, 대량 번역, 로그 요약 — 품질보다 단가가 중요", f:m=>(m.tasks||[]).includes("cheap")}
@@ -478,9 +484,12 @@ const MIX={
   create:{n:"창작·생성형", d:"답이 길게 나올 때 (보고서·코드) · 출력 75%", ex:"예: \"사업계획서 초안 써줘\" → 몇 장 분량", w:[1,3]}
 };
 const BASIS={perf:"성능",value:"가성비",price:"저렴한 순",pop:"인기"};
-const priceOf=m=>(m.cost_in==null||m.cost_out==null)?null:effCost(m);
+const isMediaCat=()=>st.cat==="image"||st.cat==="video";
+const unitOf=m=>(m.unit_price!=null)?m.unit_price:null;
+const priceOf=m=>isMediaCat()?unitOf(m):((m.cost_in==null||m.cost_out==null)?null:effCost(m));
 const basisScore=m=>{
   if(st.basis==="pop") return m.pop||0;
+  if(m.media_status==="retired"&&st.basis!=="perf") return st.basis==="price"?-1e9:0;
   if(st.basis==="price"){const p=priceOf(m);return p==null?-1e9:-p;}
   if(st.basis==="value"){const p=priceOf(m);return p==null?0:grade(m)/Math.pow(Math.max(p,0.1),0.6);}
   return grade(m);
@@ -542,7 +551,7 @@ function renderMap(){
   const cat=CATS.find(c=>c.id===st.cat)||CATS[0];
   const cat_chips=CATS.map(c=>`<button class="chip" data-cat="${c.id}" aria-pressed="${c.id===cat.id}" title="${esc(c.ex)}">${esc(c.name)}</button>`).join("");
   const models=sortByBasis(D.models.filter(m=>cat.f(m)))
-    .map((m,i)=>({m,price:effCost(m),score:grade(m),rank:i+1}));
+    .map((m,i)=>({m,price:isMediaCat()?unitOf(m):effCost(m),score:grade(m),rank:i+1}));
   const priced=models.filter(x=>x.price!=null);
   const unpriced=models.length-priced.length;
   const pMin=Math.min(...priced.map(x=>x.price)), pMax=Math.max(...priced.map(x=>x.price));
@@ -550,12 +559,13 @@ function renderMap(){
   const lo=Math.min(...prices), hi=Math.max(...prices);
   const sortedP=priced.map(x=>x.price).slice().sort((a,b)=>a-b);
   const refP=[];
-  for(const x of models) for(const k of ["doc","chat","create"]){ const v=effCostBy(x.m,k); if(v!=null) refP.push(v); }
+  if(isMediaCat()){ for(const x of priced) refP.push(x.price); }
+  else for(const x of models) for(const k of ["doc","chat","create"]){ const v=effCostBy(x.m,k); if(v!=null) refP.push(v); }
   const refMin=Math.log10(Math.max(Math.min(...refP,1),0.02)), refMax=Math.log10(Math.max(Math.max(...refP,1),0.02));
   const qt=pp=>sortedP[Math.min(sortedP.length-1,Math.max(0,Math.round(pp*(sortedP.length-1))))];
 
   const color=p=>{ if(p==null)return "#5D6675"; const tt=refMax>refMin?Math.min(1,Math.max(0,(Math.log10(Math.max(p,0.02))-refMin)/(refMax-refMin))):0.5;
-    const STOPS=[[74,222,128],[187,247,208],[203,213,225],[252,165,165],[239,68,68]];
+    const STOPS=[[15,118,110],[110,231,183],[253,230,138],[251,146,60],[194,65,12]];
     const x=Math.min(0.999,Math.max(0,tt))*(STOPS.length-1); const i=Math.floor(x), f=x-i;
     const a=STOPS[i], b=STOPS[i+1]||STOPS[i];
     const c=a.map((v,k)=>Math.round(v+(b[k]-v)*f));
@@ -566,12 +576,12 @@ function renderMap(){
   <div class="ctlwrap">
     <div class="catbox"><div class="catrow"><span class="lbl">분류</span>${cat_chips}</div></div>
     ${basisBar()}
-    <div class="bar" style="margin:2px 0 0"><span class="lbl">비용 기준</span>
+    ${isMediaCat()?`<div class="note" style="margin:2px 0 0">이미지는 장당(1K), 영상은 10초당(720p) 가격으로 비교합니다</div>`:`<div class="bar" style="margin:2px 0 0"><span class="lbl">비용 기준</span>
       ${Object.entries(MIX).map(([k,v])=>`<button class="chip two sub" data-mix="${k}" aria-pressed="${st.mix===k}"><b>${esc(v.n)}</b><span>${esc(v.d)}</span></button>`).join("")}
-    </div>
+    </div>`}
   </div>
   <div class="catdesc"><span class="arw">▼</span><b>${esc(cat.name)}</b> — ${esc(cat.ex)}</div>
-  <div class="note" style="margin:4px 0 2px">이 분류 <b>${models.length}개</b> 모델${unpriced?` · 가격 미공개 ${unpriced}개는 지도에서 제외`:""} · 타일을 누르면 상세</div>
+  <div class="note" style="margin:4px 0 2px">이 분류 <b>${models.length}개</b> 모델${unpriced?(isMediaCat()?` · 가격 미공개 ${unpriced}개는 회색으로 표시`:` · 가격 미공개 ${unpriced}개는 지도에서 제외`):""} · 타일을 누르면 상세</div>
   <details class="lgwrap"><summary>범례 보기 — <b>타일 크기 = 성능</b>, <b>색 = 가격</b></summary><div class="lg2">
     <div class="lgbox">
       <div class="lgt"><span class="lgk">크기</span> 타일이 클수록 <b>${({perf:"성능이 높음",value:"가성비가 좋음",price:"가격이 낮음",pop:"실사용량이 많음"})[st.basis]}</b><span class="tp" data-tip="위에서 고른 순위 기준이 그대로 타일 크기에 반영됩니다">ⓘ</span></div>
@@ -582,10 +592,10 @@ function renderMap(){
       <div class="lgt"><span class="lgk">색</span> <b class="c-green">초록 = 저렴</b> · <b class="c-red">빨강 = 비쌈</b></div>
       <div class="lgbar"><span><i>저렴</i></span><span class="grad"></span><span><i>비쌈</i></span></div>
       <div class="lgtick"><span>${fmtPrice(qt(0))}</span><span>${fmtPrice(qt(0.5))}</span><span>${fmtPrice(qt(1))}</span></div>
-      <div class="lgd">100만 토큰당 <span class="tp" data-tip="입력·출력 가격을 내 작업 비중으로 섞은 값. 실제로 체감하는 가격">실효단가</span> · <b class="c-green">초록 5단계</b> → <b class="c-red">빨강 5단계</b></div>
+      <div class="lgd">${isMediaCat()?(st.cat==="image"?"장당 가격(1K 기준)":"10초당 가격(720p 기준)"):`100만 토큰당 <span class="tp" data-tip="입력·출력 가격을 내 작업 비중으로 섞은 값. 실제로 체감하는 가격">실효단가</span>`} · <b class="c-green">초록 5단계</b> → <b class="c-red">빨강 5단계</b></div>
     </div>
   </div></details>
-  <div class="note" style="margin:-2px 0 8px">입력 = 내가 보낸 글(질문·첨부 문서) · 출력 = AI가 쓴 답변. 위 <b>비용 기준</b>을 바꾸면 그 작업 비중으로 가격을 다시 계산해 <b class="c-green">초록</b>·<b class="c-red">빨강</b> 위치가 바뀝니다.</div>
+  ${isMediaCat()?`<div class="note" style="margin:-2px 0 8px">이미지는 장당(1K), 영상은 10초당(720p) 가격으로 비교합니다. 종료된 모델은 참고용으로만 표시합니다.</div>`:`<div class="note" style="margin:-2px 0 8px">입력 = 내가 보낸 글(질문·첨부 문서) · 출력 = AI가 쓴 답변. 위 <b>비용 기준</b>을 바꾸면 그 작업 비중으로 가격을 다시 계산해 <b class="c-green">초록</b>·<b class="c-red">빨강</b> 위치가 바뀝니다.</div>`}
   <div class="map" id="map"><div class="maptip" id="mtip"></div></div>
   <div id="detail"></div>
   <div class="mapspacer" style="height:45vh"></div>
@@ -594,7 +604,7 @@ function renderMap(){
     <li><b>타일이 클수록 성능 등급이 높습니다.</b> 등급(0~100) = 기본 등급(최상위/중간/경량) + 컨텍스트 길이 + 지원 기능 수 + 추천 작업 폭 + 최신성입니다.</li>
     <li><b class="c-green">초록색일수록 싸고</b>, <b class="c-red">빨간색일수록 비쌉니다</b>. Finviz와 같은 색 체계이며, 입력·출력 가격을 선택한 비중으로 섞은 실효단가를 5단계로 나눈 것입니다.</li>
     <li>그래서 <b>크고 <span class="c-green">초록색</span>인 타일</b>이 성능은 높은데 가격은 싼, 이 분류의 최고 가성비 모델입니다.</li>
-    <li>가격이 공개되지 않은 모델(회색)은 지도에서 제외했지만 아래 목록에는 남아 있습니다.</li>
+    <li>가격이 공개되지 않은 모델(회색)은 지도에서 제외합니다. 단, 이미지·영상 분류에서는 회색 타일로 표시합니다.</li>
     <li>등급은 절대 성능 순위가 아닙니다. 정확한 성능 비교가 필요하면 벤치마크 연동이 필요합니다.</li></ul>`)}`;
 
   const cw=document.querySelector(".ctlwrap");
@@ -609,7 +619,9 @@ function renderMap(){
 
   const bvals=models.map(x=>basisScore(x.m));
   const bmax=Math.max(...bvals), bmin=Math.min(...bvals);
-  const items=priced.map(o=>{const rel=bmax>bmin?(basisScore(o.m)-bmin)/(bmax-bmin):0.5;
+  const greyTiles=isMediaCat()?models.filter(x=>x.price==null&&x.m.media_status!=="retired"):[];
+  const retiredTiles=isMediaCat()?models.filter(x=>x.m.media_status==="retired"):[];
+  const items=[...priced.filter(x=>!(isMediaCat()&&x.m.media_status==="retired")),...greyTiles,...retiredTiles].map(o=>{const rel=bmax>bmin?(basisScore(o.m)-bmin)/(bmax-bmin):0.5;
     return {v:Math.pow(rel*0.9+0.1,2)*100,item:o};});
   const rects=squarify(items,0,0,W,H);
   if(rects.length){
@@ -624,15 +636,16 @@ function renderMap(){
       const rr=parseInt(hex.substr(0,2),16)/255, gg=parseInt(hex.substr(2,2),16)/255, bb=parseInt(hex.substr(4,2),16)/255;
       const lin=c=>c<=0.03928?c/12.92:Math.pow((c+0.055)/1.055,2.4);
       const L=0.2126*lin(rr)+0.7152*lin(gg)+0.0722*lin(bb);
-      if(L>0.42) d.classList.add("dark"); }
+      if(L>0.20) d.classList.add("dark"); }
     d.style.cssText=`left:${r.x}px;top:${r.y}px;width:${r.w}px;height:${r.h}px;background:${color(it.price)}`;
     const hasText = r.w>=58 && r.h>=30;
     const f2 = hasText ? fitTile(m, r.w, r.h, !!ICONS[m.provider]) : {fs:9,price:false};
     d.style.fontSize=f2.fs.toFixed(1)+"px";
     d.title=m.name;
     if(hasText){
-      const label=`<div class="t1">${ICONS[m.provider]?`<img class="pi" src="${ICONS[m.provider]}" alt="">`:""}${esc(m.name)}</div>`;
-      const sub=f2.price?`<div class="t2">${it.rank}위 · ${st.basis==="pop"&&m.pop?fmtTok(m.pop):fmtPrice(it.price)} · ${it.score}점</div>`:"";
+      const label=`<div class="t1">${ICONS[m.provider]?`<img class="pi" src="${ICONS[m.provider]}" alt="">`:""}${esc(m.name)}${m.media_status==="retired"?" (종료)":""}</div>`;
+      const priceTxt=isMediaCat()?(it.price!=null?esc(m.unit_label||"단가")+" "+fmtPrice(it.price):"가격 미공개"):(st.basis==="pop"&&m.pop?fmtTok(m.pop):fmtPrice(it.price));
+      const sub=f2.price?`<div class="t2">${it.rank}위 · ${priceTxt} · ${it.score}점</div>`:"";
       d.innerHTML=label+sub;
     }
     d.onmousemove=e=>{ const t=$("#mtip"); const br=el.getBoundingClientRect();
@@ -640,7 +653,7 @@ function renderMap(){
       t.style.display="block";
       t.style.left=Math.min(px+14,W-270)+"px"; t.style.top=Math.max(8,Math.min(py-10,H-110))+"px";
       t.innerHTML=`<b>${esc(m.name)}</b><br>${esc(m.provider_label)} · ${esc(m.tier||"등급 미정")} · ${it.score}점<br>
-        실효단가 ${fmtPrice(it.price)} (입력 ${fmtPrice(m.cost_in)} / 출력 ${fmtPrice(m.cost_out)})<br>
+        ${isMediaCat()?(it.price!=null?`단가 ${fmtPrice(it.price)} (${esc(m.unit_label||"")})${m.media_note?` · ${esc(m.media_note)}`:""}`:"가격 미공개"):`실효단가 ${fmtPrice(it.price)} (입력 ${fmtPrice(m.cost_in)} / 출력 ${fmtPrice(m.cost_out)})`}<br>
         컨텍스트 ${fmtCtx(m.context)}<br><span style="opacity:.85">${esc((m.ko||m.description||"").slice(0,90))}</span>`; };
     d.onmouseleave=()=>{$("#mtip").style.display="none";};
     d.onclick=()=>showDetail(m.key);
@@ -664,8 +677,7 @@ function render(){
     render();
   });
 }
-fetch("data/models.json?v="+Date.now()).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json();})
- .catch(()=>fetch("models.json?v="+Date.now()).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json();}))
+fetch("models.json?v="+Date.now()).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json();})
  .then(d=>{
    D=d;
    $("#gen").textContent=new Date(d.generated_at).toLocaleString("ko-KR",{timeZone:"Asia/Seoul",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit"});

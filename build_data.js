@@ -26,12 +26,16 @@ const PROVIDERS = [
 ];
 
 const TASKS = [
+  { id: "assistant", name: "AI 비서 · 에이전트", desc: "일정·메일·조사를 맡기는 만능 비서 — Muse, Pickle 같은 앱의 기반이 되는 모델군" },
   { id: "coding",  name: "코딩 · 개발",        desc: "코드 작성·리팩터링·버그 수정" },
   { id: "agent",   name: "에이전트 · 자동화",   desc: "도구 호출·장시간 작업·워크플로" },
   { id: "writing", name: "문서 · 보고서",       desc: "기획서·리포트·한국어 글쓰기" },
   { id: "research",name: "리서치 · 분석",       desc: "자료 조사·비교·요약" },
   { id: "long",    name: "긴 문서 처리",        desc: "대용량 PDF·코드베이스 통째로" },
   { id: "vision",  name: "이미지 · PDF 이해",   desc: "도표·스크린샷·스캔 문서" },
+  { id: "image",   name: "이미지 생성",         desc: "광고 컷·썸네일·포스터 이미지 만들기" },
+  { id: "video",   name: "영상 생성",           desc: "10초 안팎의 홍보·시연 영상 만들기" },
+  { id: "voice",   name: "음성 생성",           desc: "내레이션·오디오북·음성 답변 읽기 (TTS)" },
   { id: "cheap",   name: "대량 · 저비용",       desc: "분류·추출·번역 등 반복 작업" },
 ];
 
@@ -100,6 +104,7 @@ function mapModel(pid, mid, m, country, label) {
     vision: input.includes("image") || input.includes("video"),
     pdf: input.includes("pdf"),
     audio_in: input.includes("audio"),
+    audio_out: out.includes("audio"),
     image_out: out.includes("image"),
     video_out: out.includes("video"),
   };
@@ -324,6 +329,52 @@ async function getJSON(url, timeoutMs = 30000) {
     providers.push({ id: p.id, name: p.label, country: p.country, doc: raw.doc || "", models });
     all.push(...models);
   }
+
+  // 이미지·영상 전용 가격표(media.json) 병합
+  const MEDIA_FILE = path.join(DATA_DIR, "media.json");
+  let media = [];
+  if (fs.existsSync(MEDIA_FILE)) {
+    try { media = JSON.parse(fs.readFileSync(MEDIA_FILE, "utf8")).entries || []; } catch (e) { console.error("media.json parse failed", e.message); }
+  }
+  const mediaByKey = new Map(media.map(m => [m.key, m]));
+  for (const m of media) {
+    const ex = all.find(x => x.key === m.key);
+    if (ex) {
+      // 이미 수집된 모델에는 단가 정보만 붙인다
+      ex.unit_price = m.unit_price; ex.unit = m.unit; ex.unit_label = m.unit_label;
+      ex.media_status = m.status; ex.media_note = m.note || ""; ex.media_source = m.source || "";
+      if (m.name) ex.name = m.name;
+      if (m.tasks) ex.tasks = [...new Set([...(ex.tasks || []), ...m.tasks])];
+      if (m.ko && !notes[m.key]) { ex.ko = m.ko; ex.strengths = m.strengths || ex.strengths; ex.tier = m.tier || ex.tier; ex.pick = !!m.pick; }
+    } else {
+      // models.dev에 없는 전용 모델은 synthetic으로 추가한다
+      all.push({
+        key: m.key, provider: m.provider, provider_label: m.provider_label, country: m.country,
+        id: m.id, name: m.name, family: "", description: m.ko || "", release: null, updated: null,
+        knowledge: null, reasoning: false, tool_call: false, structured: false, attachment: false,
+        open_weights: !!m.open_weights, context: 0, max_output: 0,
+        cost_in: null, cost_out: null, cost_cache_read: null,
+        vision: false, pdf: false, audio_in: false,
+        image_out: m.kind === "image", video_out: m.kind === "video",
+        audio_out: false, pop: null, pop_rank: null, pop_chg: null, pop_name: null,
+        ko: m.ko || "", ko_hl: "", strengths: m.strengths || [], tasks: m.tasks || [],
+        caution: "", pick: !!m.pick, tier: m.tier || "",
+        unit_price: m.unit_price, unit: m.unit, unit_label: m.unit_label,
+        media_status: m.status, media_note: m.note || "", media_source: m.source || "",
+        synthetic: true,
+      });
+    }
+  }
+  // media 전용 provider 그룹 (models.dev 12개 업체에 없는 경우)
+  const mediaProv = {};
+  for (const m of media) {
+    if (providers.some(p => p.id === m.provider)) continue;
+    (mediaProv[m.provider] ||= { id: m.provider, name: m.provider_label, country: m.country, doc: "", models: [] });
+  }
+  for (const m of all) {
+    if (m.synthetic && mediaProv[m.provider]) mediaProv[m.provider].models.push(m);
+  }
+  for (const p of Object.values(mediaProv)) if (p.models.length) providers.push(p);
 
   // 업데이트 이력: 이전 데이터와 비교
   const prevFile = path.join(DATA_DIR, "models.json");

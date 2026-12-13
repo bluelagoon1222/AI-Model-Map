@@ -2,7 +2,7 @@
   "openai/gpt-6-astra": {
     "ko": "OpenAI 최상위 모델. 복잡한 추론·코딩·컴퓨터 사용·리서치·문서 작업을 한 모델로 처리하려는 '만능 최상급'.",
     "strengths": ["복잡한 다단계 추론", "컴퓨터 사용(화면 조작)", "긴 문서·리서치"],
-    "tasks": ["research", "agent", "writing"],
+    "tasks": ["assistant", "research", "agent", "writing"],
     "caution": "입력 $10 / 출력 $50 (1M 토큰)로 가장 비싼 축. 짧은 작업엔 과함.",
     "tier": "flagship",
     "pick": true
@@ -32,7 +32,7 @@
   "anthropic/claude-fable-5-1": {
     "ko": "긴 호흡의 에이전트 작업과 까다로운 추론을 위한 Claude 최상위 계열. 창작·분석에도 강점.",
     "strengths": ["장시간 자율 작업", "난도 높은 추론", "창작·분석"],
-    "tasks": ["agent", "writing", "research"],
+    "tasks": ["assistant", "agent", "writing", "research"],
     "caution": "입력 $10 / 출력 $50. 일상 작업엔 Sonnet으로 충분한 경우가 많음.",
     "tier": "flagship",
     "pick": true
@@ -40,7 +40,7 @@
   "anthropic/claude-opus-5-5": {
     "ko": "장시간 이어지는 에이전트형 코딩과 전문 지식 작업에 맞춘 Opus. Fable보다 저렴하면서 코딩에 강함.",
     "strengths": ["에이전트 코딩", "장기 작업 일관성", "도구 사용"],
-    "tasks": ["coding", "agent"],
+    "tasks": ["assistant", "coding", "agent"],
     "caution": "창작·최난도 추론은 Fable 계열이 우위.",
     "tier": "flagship",
     "pick": true
@@ -48,7 +48,7 @@
   "anthropic/claude-sonnet-5-5": {
     "ko": "일상 코딩·에이전트·지식 작업의 '가성비 주력'. Claude를 기본으로 쓸 때 가장 무난한 선택.",
     "strengths": ["코딩", "에이전트", "균형 잡힌 가격"],
-    "tasks": ["coding", "agent", "writing"],
+    "tasks": ["assistant", "coding", "agent", "writing"],
     "caution": "",
     "tier": "mid",
     "pick": true
@@ -63,7 +63,7 @@
   "google/gemini-4-argon": {
     "ko": "구글 최상위 추론 모델. 대규모 소프트웨어 엔지니어링·수학·과학·장시간 자율 작업에 특화.",
     "strengths": ["소프트웨어 엔지니어링", "수학·과학 추론", "장시간 자율 실행"],
-    "tasks": ["coding", "agent", "research"],
+    "tasks": ["assistant", "coding", "agent", "research"],
     "caution": "출력 $10으로 저렴한 편은 아님.",
     "tier": "flagship",
     "pick": true
@@ -71,7 +71,7 @@
   "google/gemini-3.8-flash": {
     "ko": "Flash 계열 최상급. 장시간 소프트웨어 작업과 자율 에이전트를 낮은 가격에.",
     "strengths": ["가격 대비 성능", "에이전트", "멀티모달"],
-    "tasks": ["coding", "agent", "vision"],
+    "tasks": ["assistant", "coding", "agent", "vision"],
     "caution": "",
     "tier": "mid",
     "pick": true
@@ -86,7 +86,7 @@
   "xai/grok-4.7": {
     "ko": "xAI 최전선 모델. 장시간 에이전트·코딩·지식 작업·시각 프로젝트를 함께 노림.",
     "strengths": ["에이전트", "코딩", "실시간 정보 결합(X 플랫폼)"],
-    "tasks": ["agent", "coding", "research"],
+    "tasks": ["assistant", "agent", "coding", "research"],
     "caution": "컨텍스트 50만 토큰으로 경쟁 모델(100만)보다 짧음.",
     "tier": "flagship",
     "pick": true
@@ -115,28 +115,28 @@
   "meta/muse-wonder-1.0": {
     "ko": "Meta의 최전선 멀티모달 추론 모델. 개인·업무용 에이전트와 장시간 작업 지향.",
     "strengths": ["멀티모달", "에이전트", "장시간 작업"],
-    "tasks": ["agent", "vision", "research"],
+    "tasks": ["assistant", "agent", "vision", "research"],
     "caution": "",
     "tier": "flagship"
   },
   "meta/muse-spark-1.3": {
     "ko": "장시간 에이전트·멀티에이전트·코딩에 맞춘 멀티모달 추론 모델. 가격 대비 실용적.",
     "strengths": ["코딩", "멀티에이전트", "가격"],
-    "tasks": ["coding", "agent"],
+    "tasks": ["assistant", "coding", "agent"],
     "caution": "",
     "tier": "mid"
   },
   "mistral/mistral-large-4": {
     "ko": "1조 파라미터 멀티모달 MoE. 유럽 규제·온프레미스 환경에서 선택지가 되는 추론·코딩 모델.",
     "strengths": ["유럽 데이터 주권", "코딩", "멀티모달"],
-    "tasks": ["coding", "agent"],
+    "tasks": ["assistant", "coding", "agent"],
     "caution": "최전선 성능은 미국·중국 상위 모델보다 한 단계 아래로 평가되는 경우가 많음.",
     "tier": "mid"
   },
   "deepseek/deepseek-v4-pro": {
     "ko": "100만 토큰 컨텍스트에 사고/비사고 모드를 모두 지원하는 DeepSeek 주력. 오픈웨이트.",
     "strengths": ["초저가", "오픈웨이트(자체 호스팅)", "100만 컨텍스트"],
-    "tasks": ["coding", "long", "cheap"],
+    "tasks": ["assistant", "coding", "long", "cheap"],
     "caution": "민감 정보는 중국 서버 이슈로 자체 호스팅 검토.",
     "tier": "flagship",
     "pick": true
@@ -152,7 +152,7 @@
   "moonshotai/kimi-k3.1-pro": {
     "ko": "100만 컨텍스트·상시 추론의 멀티모달 Kimi. 코딩, 3D 제작, 금융 리서치를 겨냥.",
     "strengths": ["장문 컨텍스트", "코딩", "금융·리서치"],
-    "tasks": ["long", "coding", "research"],
+    "tasks": ["assistant", "long", "coding", "research"],
     "caution": "상시 추론이라 단순 작업엔 토큰 소모가 큼.",
     "tier": "flagship",
     "pick": true
@@ -160,7 +160,7 @@
   "moonshotai/kimi-k3": {
     "ko": "사고 강도를 켜고 끌 수 있는 100만 컨텍스트 멀티모달 모델. 장시간 에이전트 작업용.",
     "strengths": ["오픈웨이트", "장시간 에이전트", "가격"],
-    "tasks": ["agent", "long", "coding"],
+    "tasks": ["assistant", "agent", "long", "coding"],
     "caution": "",
     "tier": "mid"
   },
@@ -174,7 +174,7 @@
   "alibaba/qwen3.8-max": {
     "ko": "2.4조 파라미터 MoE 플래그십. 코딩·전문 업무·멀티모달·장시간 작업을 모두 노림.",
     "strengths": ["코딩", "멀티모달", "장문"],
-    "tasks": ["coding", "vision", "agent"],
+    "tasks": ["assistant", "coding", "vision", "agent"],
     "caution": "",
     "tier": "flagship",
     "pick": true
@@ -196,7 +196,7 @@
   "zhipuai/glm-5.3": {
     "ko": "장시간 코딩·에이전트·복잡한 프로젝트 수행을 겨냥한 GLM 플래그십. 오픈웨이트.",
     "strengths": ["장시간 코딩", "오픈웨이트", "에이전트"],
-    "tasks": ["coding", "agent"],
+    "tasks": ["assistant", "coding", "agent"],
     "caution": "",
     "tier": "flagship",
     "pick": true
@@ -233,8 +233,60 @@
   "cohere/command-a-plus-05-2026": {
     "ko": "다국어 에이전트·기업 워크플로에 맞춘 Cohere 상위 모델. 검색 연동(RAG) 환경에서 자주 쓰임.",
     "strengths": ["다국어", "기업 RAG", "에이전트"],
-    "tasks": ["research", "agent"],
+    "tasks": ["assistant", "research", "agent"],
+    "caution": "",
+    "tier": "mid"
+  },
+
+  "google/gemini-2.5-flash-preview-tts": {
+    "ko": "구글 TTS. 자연스러운 내레이션·대화 음성. 출력 기준 분당 약 $0.015.",
+    "strengths": ["자연스러운 낭독", "다화자 대화", "저렴"],
+    "tasks": ["voice"],
+    "caution": "음성 출력은 25토큰/초로 과금. 입력 $0.50 / 출력 $10.00 (100만 토큰당).",
+    "tier": "mid",
+    "pick": true
+  },
+  "google/gemini-2.5-pro-preview-tts": {
+    "ko": "구글 고품질 TTS. 표현력이 중요한 내레이션·연기용 음성.",
+    "strengths": ["표현력", "고품질 음성"],
+    "tasks": ["voice"],
+    "caution": "입력 $1.00 / 출력 $20.00 (100만 토큰당).",
+    "tier": "flagship"
+  },
+  "google/gemini-3.1-flash-tts-preview": {
+    "ko": "구글 TTS. 입력 $1.00 / 출력 $20.00 (100만 토큰당).",
+    "strengths": ["TTS"],
+    "tasks": ["voice"],
+    "caution": "2026-11-17 퇴출 예정으로 표기됨 — 적용 시 models.dev 현행 여부 재확인 필요.",
+    "tier": "mid"
+  },
+  "mistral/voxtral-mini-tts-latest": {
+    "ko": "Mistral 경량 TTS. 가격 미공개.",
+    "strengths": ["경량", "TTS"],
+    "tasks": ["voice"],
+    "caution": "공식 가격 미공개.",
+    "tier": "light"
+  },
+  "alibaba/qwen3-omni-flash": {
+    "ko": "텍스트·이미지·오디오를 한 번에 다루는 옴니 모델. 음성 포함 멀티모달 에이전트용.",
+    "strengths": ["오디오 입력", "멀티모달", "저가"],
+    "tasks": ["voice", "vision"],
+    "caution": "",
+    "tier": "light"
+  },
+  "alibaba/qwen3.5-omni-flash": {
+    "ko": "Qwen 옴니 계열. 음성 입출력 포함 멀티모달.",
+    "strengths": ["오디오 입출력", "멀티모달"],
+    "tasks": ["voice", "vision"],
+    "caution": "",
+    "tier": "light"
+  },
+  "alibaba/qwen3.5-omni-plus": {
+    "ko": "Qwen 옴니 상위 계열. 음성 입출력 포함 멀티모달.",
+    "strengths": ["오디오 입출력", "멀티모달"],
+    "tasks": ["voice", "vision"],
     "caution": "",
     "tier": "mid"
   }
+
 }

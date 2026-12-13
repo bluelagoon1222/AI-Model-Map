@@ -1,5 +1,39 @@
 [
  {
+  "at": "2026-12-13T07:15:16.408Z",
+  "added": [
+   "openai/gpt-6-luna-healthcare",
+   "openai/gpt-6.1-terra-healthcare",
+   "openai/gpt-6.3-astra-healthcare",
+   "google/gemini-nano-banana-2.1",
+   "openai/gpt-image-2.6-sunburst",
+   "bfl/flux-3-image",
+   "bfl/flux-3-image-klein",
+   "bfl/flux-2-pro",
+   "ideogram/ideogram-v3",
+   "ideogram/ideogram-4.6",
+   "google/imagen-4",
+   "google/veo-3.1-lite",
+   "google/veo-3.1-fast",
+   "google/veo-3.1",
+   "openai/sora-2",
+   "openai/sora-2-pro",
+   "kling/kling-2.5-turbo",
+   "kling/kling-2.6",
+   "kling/kling-3.0",
+   "kling/kling-4.0",
+   "runway/gen-4-turbo",
+   "alibaba/wan-3.0",
+   "bytedance/seedance-2.0",
+   "bytedance/seedance-2.0-mini",
+   "bytedance/seedance-2.5",
+   "bfl/flux-3-max",
+   "luma/ray-2",
+   "luma/ray-3.2",
+   "minimax/minimax-h3-lite"
+  ]
+ },
+ {
   "at": "2026-12-12T10:52:09.961Z",
   "added": [
    "openai/gpt-6.3-astra"
