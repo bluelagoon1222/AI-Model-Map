@@ -1,5 +1,11 @@
 [
  {
+  "at": "2026-12-15T15:14:24.977Z",
+  "added": [
+   "minimax/MiniMax-M4-Highspeed"
+  ]
+ },
+ {
   "at": "2026-12-13T07:15:16.408Z",
   "added": [
    "openai/gpt-6-luna-healthcare",
