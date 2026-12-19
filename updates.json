@@ -1,5 +1,13 @@
 [
  {
+  "at": "2026-12-19T00:03:27.479Z",
+  "added": [
+   "google/gemini-helium",
+   "mistral/mistral-5-flash",
+   "mistral/mistral-5-nano"
+  ]
+ },
+ {
   "at": "2026-12-15T15:14:24.977Z",
   "added": [
    "minimax/MiniMax-M4-Highspeed"
