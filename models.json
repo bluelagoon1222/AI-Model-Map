@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T02:31:46.238Z",
+ "generated_at": "2026-12-23T00:57:59.041Z",
  "sources": [
   "models.dev",
   "openrouter.ai"
@@ -40,12 +40,12 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "research": 0.008375696136809035,
-      "cheap": 0.03169898713934896,
-      "agent": 0.008920539501052852,
-      "writing": 0.020916594960574932
+      "research": 0.008310383542532473,
+      "cheap": 0.03193728056060402,
+      "agent": 0.008951410947079144,
+      "writing": 0.02142210441224555
      },
-     "spend_total": 0.20522014374141415,
+     "spend_total": 0.2065439586436218,
      "spend_slug": "openai/gpt-6-luna",
      "spend_key": "openai/gpt-6-luna",
      "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $0.1 / 출력 $0.5 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 저렴한 가격이 장점입니다. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -85,9 +85,9 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "agent": 0.018552611352745066
+      "agent": 0.01831998693372749
      },
-     "spend_total": 0.05530474540318419,
+     "spend_total": 0.05453282488872445,
      "spend_slug": "openai/gpt-6-1-terra",
      "spend_key": "openai/gpt-6-1-terra",
      "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $1 / 출력 $5 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -127,10 +127,10 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "coding": 0.01350997387788112,
-      "agent": 0.010970499608813179
+      "coding": 0.01873159490809459,
+      "agent": 0.011266145574438948
      },
-     "spend_total": 0.12684344281822588,
+     "spend_total": 0.16389883112900583,
      "spend_slug": "openai/gpt-6-3-astra",
      "spend_key": "openai/gpt-6-3-astra",
      "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $8 / 출력 $40 (100만 토큰당). 추론·비전·PDF·음성·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -170,10 +170,10 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "coding": 0.01350997387788112,
-      "agent": 0.010970499608813179
+      "coding": 0.01873159490809459,
+      "agent": 0.011266145574438948
      },
-     "spend_total": 0.12684344281822588,
+     "spend_total": 0.16389883112900583,
      "spend_slug": "openai/gpt-6-3-astra",
      "spend_key": "openai/gpt-6-3-astra",
      "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $8 / 출력 $40 (100만 토큰당). 추론·비전·PDF·음성·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -213,10 +213,10 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "research": 0.004149294378422038,
-      "coding": 0.005511515504052627
+      "research": 0.0043002811577695825,
+      "coding": 0.005442263258786517
      },
-     "spend_total": 0.0613701029146415,
+     "spend_total": 0.061617213965969364,
      "spend_slug": "openai/gpt-6-astra",
      "spend_key": "openai/gpt-6-astra",
      "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $10 / 출력 $50 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -256,11 +256,11 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "research": 0.013856865555158823,
-      "cheap": 0.05445314810133449,
-      "coding": 0.01687439633397714
+      "research": 0.017116809657412455,
+      "cheap": 0.05315532926091314,
+      "coding": 0.016498585323086835
      },
-     "spend_total": 0.3075250234917823,
+     "spend_total": 0.3197379730855839,
      "spend_slug": "openai/gpt-6-1-sol",
      "spend_key": "openai/gpt-6-1-sol",
      "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $2 / 출력 $10 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -300,12 +300,12 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "coding": 0.026832027399967776,
-      "research": 0.022636395787944942,
-      "agent": 0.008063198142009459,
-      "writing": 0.006366101290138123
+      "coding": 0.02585204029414205,
+      "research": 0.02269274347516948,
+      "agent": 0.007710702080602428,
+      "writing": 0.00626677582722584
      },
-     "spend_total": 0.35648382262108036,
+     "spend_total": 0.34795384966105514,
      "spend_slug": "openai/gpt-6-2-astra",
      "spend_key": "openai/gpt-6-2-astra",
      "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $8 / 출력 $40 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -345,11 +345,11 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "coding": 0.037535840926851465,
-      "research": 0.012018548255102155,
-      "agent": 0.02119049857261377
+      "coding": 0.038604905859057397,
+      "research": 0.017851410579503305,
+      "agent": 0.02157823556367722
      },
-     "spend_total": 0.3912443764177285,
+     "spend_total": 0.4314602513336441,
      "spend_slug": "openai/gpt-6-2-sol",
      "spend_key": "openai/gpt-6-2-sol",
      "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $2 / 출력 $10 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -389,12 +389,12 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "coding": 0.026832027399967776,
-      "research": 0.022636395787944942,
-      "agent": 0.008063198142009459,
-      "writing": 0.006366101290138123
+      "coding": 0.02585204029414205,
+      "research": 0.02269274347516948,
+      "agent": 0.007710702080602428,
+      "writing": 0.00626677582722584
      },
-     "spend_total": 0.35648382262108036,
+     "spend_total": 0.34795384966105514,
      "spend_slug": "openai/gpt-6-2-astra",
      "spend_key": "openai/gpt-6-2-astra",
      "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $8 / 출력 $40 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -434,11 +434,11 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "coding": 0.037535840926851465,
-      "research": 0.012018548255102155,
-      "agent": 0.02119049857261377
+      "coding": 0.038604905859057397,
+      "research": 0.017851410579503305,
+      "agent": 0.02157823556367722
      },
-     "spend_total": 0.3912443764177285,
+     "spend_total": 0.4314602513336441,
      "spend_slug": "openai/gpt-6-2-sol",
      "spend_key": "openai/gpt-6-2-sol",
      "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $2 / 출력 $10 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -478,9 +478,9 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "agent": 0.018552611352745066
+      "agent": 0.01831998693372749
      },
-     "spend_total": 0.05530474540318419,
+     "spend_total": 0.05453282488872445,
      "spend_slug": "openai/gpt-6-1-terra",
      "spend_key": "openai/gpt-6-1-terra",
      "ko": "시각 추론·정밀한 컴퓨터 사용·자연스러운 문장에 특화된 빠른 모델.",
@@ -528,11 +528,11 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "research": 0.013856865555158823,
-      "cheap": 0.05445314810133449,
-      "coding": 0.01687439633397714
+      "research": 0.017116809657412455,
+      "cheap": 0.05315532926091314,
+      "coding": 0.016498585323086835
      },
-     "spend_total": 0.3075250234917823,
+     "spend_total": 0.3197379730855839,
      "spend_slug": "openai/gpt-6-1-sol",
      "spend_key": "openai/gpt-6-1-sol",
      "ko": "Astra에 근접한 성능을 절반 가격에. 복잡한 코딩·에이전트 작업의 실용적 주력.",
@@ -579,17 +579,17 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "research": 0.008375696136809035,
-      "cheap": 0.03169898713934896,
-      "agent": 0.008920539501052852,
-      "writing": 0.020916594960574932
+      "research": 0.008310383542532473,
+      "cheap": 0.03193728056060402,
+      "agent": 0.008951410947079144,
+      "writing": 0.02142210441224555
      },
-     "spend_total": 0.20522014374141415,
+     "spend_total": 0.2065439586436218,
      "spend_slug": "openai/gpt-6-luna",
      "spend_key": "openai/gpt-6-luna",
-     "pop": 8189999999999.999,
-     "pop_rank": 6,
-     "pop_chg": "-5%",
+     "pop": 8100000000000,
+     "pop_rank": 4,
+     "pop_chg": "-6%",
      "pop_name": "GPT-6 Luna",
      "ko": "OpenAI에서 가장 저렴하고 빠른 모델. 대량·반복 작업용.",
      "ko_hl": "저렴",
@@ -634,9 +634,9 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "research": 0.003279614245704241
+      "research": 0.0032329000063300146
      },
-     "spend_total": 0.018151241519868945,
+     "spend_total": 0.017848672264549843,
      "spend_slug": "openai/gpt-6-sol",
      "spend_key": "openai/gpt-6-sol",
      "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $2 / 출력 $10 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -676,10 +676,10 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "research": 0.004149294378422038,
-      "coding": 0.005511515504052627
+      "research": 0.0043002811577695825,
+      "coding": 0.005442263258786517
      },
-     "spend_total": 0.0613701029146415,
+     "spend_total": 0.061617213965969364,
      "spend_slug": "openai/gpt-6-astra",
      "spend_key": "openai/gpt-6-astra",
      "ko": "OpenAI 최상위 모델. 복잡한 추론·코딩·컴퓨터 사용·리서치·문서 작업을 한 모델로 처리하려는 '만능 최상급'.",
@@ -800,9 +800,9 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "research": 0.004672350989112009
+      "research": 0.004560953272990119
      },
-     "spend_total": 0.025859434956430175,
+     "spend_total": 0.025180785061131437,
      "spend_slug": "openai/gpt-5-6-luna",
      "spend_key": "openai/gpt-5-6-luna",
      "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $5 / 출력 $30 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -842,9 +842,9 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "research": 0.004672350989112009
+      "research": 0.004560953272990119
      },
-     "spend_total": 0.025859434956430175,
+     "spend_total": 0.025180785061131437,
      "spend_slug": "openai/gpt-5-6-luna",
      "spend_key": "openai/gpt-5-6-luna",
      "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $0.2 / 출력 $1.2 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 저렴한 가격이 장점입니다. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -884,9 +884,9 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "research": 0.0024714791104049694
+      "research": 0.002337463977117004
      },
-     "spend_total": 0.013678564271097206,
+     "spend_total": 0.012905016664933556,
      "spend_slug": "openai/gpt-5-6-sol",
      "spend_key": "openai/gpt-5-6-sol",
      "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $5 / 출력 $30 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -926,9 +926,9 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "research": 0.005058574122485474
+      "research": 0.00494420733882363
      },
-     "spend_total": 0.027997012381459605,
+     "spend_total": 0.027296710763047582,
      "spend_slug": "openai/gpt-5-6-terra",
      "spend_key": "openai/gpt-5-6-terra",
      "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $2 / 출력 $12 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -968,9 +968,9 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "research": 0.005155758197513451
+      "research": 0.005118312692276852
      },
-     "spend_total": 0.028534884059517002,
+     "spend_total": 0.028257937335847732,
      "spend_slug": "openai/gpt-5-5-pro",
      "spend_key": "openai/gpt-5-5-pro",
      "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $5 / 출력 $30 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -1010,9 +1010,9 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "research": 0.005155758197513451
+      "research": 0.005118312692276852
      },
-     "spend_total": 0.028534884059517002,
+     "spend_total": 0.028257937335847732,
      "spend_slug": "openai/gpt-5-5-pro",
      "spend_key": "openai/gpt-5-5-pro",
      "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $30 / 출력 $180 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -1387,9 +1387,9 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "writing": 0.012920784247381951
+      "writing": 0.01306041365900581
      },
-     "spend_total": 0.04098431248984838,
+     "spend_total": 0.041260582821968234,
      "spend_slug": "openai/gpt-4-1-mini-2025-04-14",
      "spend_key": "openai/gpt-4-1-mini-2025-04-14",
      "ko": "OpenAI의 범용 모델. 컨텍스트 1M 토큰. 입력 $2 / 출력 $8 (100만 토큰당). 비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -1429,9 +1429,9 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "writing": 0.012920784247381951
+      "writing": 0.01306041365900581
      },
-     "spend_total": 0.04098431248984838,
+     "spend_total": 0.041260582821968234,
      "spend_slug": "openai/gpt-4-1-mini-2025-04-14",
      "spend_key": "openai/gpt-4-1-mini-2025-04-14",
      "ko": "OpenAI의 범용 모델. 컨텍스트 1M 토큰. 입력 $0.4 / 출력 $1.6 (100만 토큰당). 비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -1623,9 +1623,9 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "research": 0.006707153981936774
+      "research": 0.006607687352464361
      },
-     "spend_total": 0.03712118643116298,
+     "spend_total": 0.036480697129457784,
      "spend_slug": "anthropic/claude-opus-5",
      "spend_key": "anthropic/claude-opus-5",
      "ko": "Anthropic의 범용 모델. 컨텍스트 1M 토큰. 입력 $4 / 출력 $20 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -1665,9 +1665,9 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "agent": 0.01797169419381355
+      "agent": 0.017535998677233405
      },
-     "spend_total": 0.05357304979633934,
+     "spend_total": 0.052199139037262456,
      "spend_slug": "anthropic/claude-sonnet-5",
      "spend_key": "anthropic/claude-sonnet-5",
      "ko": "Anthropic의 범용 모델. 컨텍스트 1M 토큰. 입력 $2 / 출력 $10 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -1707,13 +1707,13 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "coding": 0.09801523212600369,
-      "writing": 0.06210086846238356,
-      "research": 0.07314714984697525,
-      "agent": 0.04518023157538982,
-      "cheap": 0.043436364052572736
+      "coding": 0.0975872070134804,
+      "research": 0.07326173953223,
+      "writing": 0.06370809939339,
+      "agent": 0.046144232350387254,
+      "cheap": 0.04317363814962169
      },
-     "spend_total": 1.5098305175885316,
+     "spend_total": 1.5119398035514042,
      "spend_slug": "anthropic/claude-fable-5-2",
      "spend_key": "anthropic/claude-fable-5-2",
      "ko": "Anthropic의 범용 모델. 컨텍스트 1M 토큰. 입력 $8 / 출력 $40 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -1753,10 +1753,10 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "cheap": 0.011332424056148309,
-      "agent": 0.006748116082937393
+      "cheap": 0.01135068293235397,
+      "agent": 0.006758766371001256
      },
-     "spend_total": 0.04368442859443239,
+     "spend_total": 0.04369642679258062,
      "spend_slug": "anthropic/claude-haiku-5-5",
      "spend_key": "anthropic/claude-haiku-5-5",
      "ko": "빠른 응답·분류·가벼운 에이전트용 소형 모델. Claude 계열에서 가장 저렴.",
@@ -1802,13 +1802,13 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "coding": 0.07520716671622688,
-      "research": 0.10971177078427519,
-      "cheap": 0.1075487300510869,
-      "writing": 0.09503472122800705,
-      "agent": 0.1347968666361056
+      "coding": 0.07516216633386483,
+      "research": 0.10968932284258875,
+      "cheap": 0.10856177794706894,
+      "writing": 0.09539926931358417,
+      "agent": 0.13480533913582157
      },
-     "spend_total": 2.058214359799085,
+     "spend_total": 2.0568467440818363,
      "spend_slug": "anthropic/claude-sonnet-5-5",
      "spend_key": "anthropic/claude-sonnet-5-5",
      "ko": "일상 코딩·에이전트·지식 작업의 '가성비 주력'. Claude를 기본으로 쓸 때 가장 무난한 선택.",
@@ -1857,18 +1857,18 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "coding": 0.2697941622533502,
-      "research": 0.24412699742526986,
-      "cheap": 0.19224592652137729,
-      "writing": 0.18703235256983927,
-      "agent": 0.3407691698924818
+      "coding": 0.2696982969417383,
+      "research": 0.24168166592692808,
+      "cheap": 0.192227888695268,
+      "writing": 0.18844197631389717,
+      "agent": 0.34105634727515405
      },
-     "spend_total": 5.2400317393685345,
+     "spend_total": 5.221126720261451,
      "spend_slug": "anthropic/claude-opus-5-5",
      "spend_key": "anthropic/claude-opus-5-5",
-     "pop": 8570000000000,
-     "pop_rank": 4,
-     "pop_chg": "-23%",
+     "pop": 8020000000000,
+     "pop_rank": 5,
+     "pop_chg": "-26%",
      "pop_name": "Claude Opus 5.5",
      "ko": "장시간 이어지는 에이전트형 코딩과 전문 지식 작업에 맞춘 Opus. Fable보다 저렴하면서 코딩에 강함.",
      "ko_hl": "코딩",
@@ -1914,12 +1914,6 @@
      "audio_out": false,
      "image_out": false,
      "video_out": false,
-     "spend": {
-      "coding": 0.0045351326773471895
-     },
-     "spend_total": 0.03160189004717057,
-     "spend_slug": "anthropic/claude-fable-5-1",
-     "spend_key": "anthropic/claude-fable-5-1",
      "ko": "긴 호흡의 에이전트 작업과 까다로운 추론을 위한 Claude 최상위 계열. 창작·분석에도 강점.",
      "ko_hl": "창작·분석",
      "strengths": [
@@ -1966,9 +1960,9 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "research": 0.006707153981936774
+      "research": 0.006607687352464361
      },
-     "spend_total": 0.03712118643116298,
+     "spend_total": 0.036480697129457784,
      "spend_slug": "anthropic/claude-opus-5",
      "spend_key": "anthropic/claude-opus-5",
      "ko": "Anthropic의 범용 모델. 컨텍스트 1M 토큰. 입력 $5 / 출력 $25 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -2008,9 +2002,9 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "agent": 0.01797169419381355
+      "agent": 0.017535998677233405
      },
-     "spend_total": 0.05357304979633934,
+     "spend_total": 0.052199139037262456,
      "spend_slug": "anthropic/claude-sonnet-5",
      "spend_key": "anthropic/claude-sonnet-5",
      "ko": "Anthropic의 범용 모델. 컨텍스트 1M 토큰. 입력 $2 / 출력 $10 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -2050,13 +2044,13 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "coding": 0.09801523212600369,
-      "writing": 0.06210086846238356,
-      "research": 0.07314714984697525,
-      "agent": 0.04518023157538982,
-      "cheap": 0.043436364052572736
+      "coding": 0.0975872070134804,
+      "research": 0.07326173953223,
+      "writing": 0.06370809939339,
+      "agent": 0.046144232350387254,
+      "cheap": 0.04317363814962169
      },
-     "spend_total": 1.5098305175885316,
+     "spend_total": 1.5119398035514042,
      "spend_slug": "anthropic/claude-fable-5-2",
      "spend_key": "anthropic/claude-fable-5-2",
      "ko": "Anthropic의 범용 모델. 컨텍스트 1M 토큰. 입력 $10 / 출력 $50 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -2432,13 +2426,13 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "coding": 0.12247974750912559,
-      "research": 0.1398225292179767,
-      "cheap": 0.11032491943116811,
-      "writing": 0.08230456750295416,
-      "agent": 0.10848341717501211
+      "coding": 0.12411903740225483,
+      "research": 0.1411298113627525,
+      "cheap": 0.11051202665948207,
+      "writing": 0.0895561396495993,
+      "agent": 0.11127248225942214
      },
-     "spend_total": 2.4412255575624178,
+     "spend_total": 2.4866862816463526,
      "spend_slug": "google/gemini-4-neon",
      "spend_key": "google/gemini-4-neon",
      "ko": "Google의 범용 모델. 컨텍스트 1M 토큰. 입력 $3 / 출력 $15 (100만 토큰당). 추론·비전·PDF·음성·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -2478,10 +2472,10 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "writing": 0.00819050538018592,
-      "research": 0.010174607567811267
+      "research": 0.006411498293580883,
+      "writing": 0.008418865879963587
      },
-     "spend_total": 0.08229205708413652,
+     "spend_total": 0.06199450858453911,
      "spend_slug": "google/gemini-4-hydrogen",
      "spend_key": "google/gemini-4-hydrogen",
      "ko": "Google의 범용 모델. 컨텍스트 1M 토큰. 입력 $1.5 / 출력 $7.5 (100만 토큰당). 추론·비전·PDF·음성·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -2521,13 +2515,13 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "writing": 0.03578698411366752,
-      "research": 0.03321560992801529,
-      "coding": 0.02010622941951488,
-      "cheap": 0.010079343006100971,
-      "agent": 0.008046162076237031
+      "writing": 0.03531174336150824,
+      "research": 0.03252837064601516,
+      "coding": 0.019525945808393032,
+      "cheap": 0.010943753325368255,
+      "agent": 0.007980610244931038
      },
-     "spend_total": 0.48240194694856475,
+     "spend_total": 0.4735242017277341,
      "spend_slug": "google/gemini-4-carbon",
      "spend_key": "google/gemini-4-carbon",
      "ko": "Google의 범용 모델. 컨텍스트 1M 토큰. 입력 $4 / 출력 $20 (100만 토큰당). 추론·비전·PDF·음성·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -2567,12 +2561,12 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "writing": 0.08262343353669695,
-      "cheap": 0.02311591637295599,
-      "research": 0.010989814692043876,
-      "agent": 0.032888840416161316
+      "cheap": 0.022630322821835268,
+      "writing": 0.0813545107448552,
+      "research": 0.01078029685568497,
+      "agent": 0.031753754060745855
      },
-     "spend_total": 0.46901844321979574,
+     "spend_total": 0.4580621627831176,
      "spend_slug": "google/gemini-4-argon",
      "spend_key": "google/gemini-4-argon",
      "ko": "구글 최상위 추론 모델. 대규모 소프트웨어 엔지니어링·수학·과학·장시간 자율 작업에 특화.",
@@ -2621,11 +2615,12 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "cheap": 0.055465650928434994,
-      "writing": 0.08464351304409627,
-      "agent": 0.02965890486824223
+      "cheap": 0.055857242510451044,
+      "writing": 0.08391384244178238,
+      "agent": 0.02968710522638525,
+      "research": 0.003694946659502355
      },
-     "spend_total": 0.47225295498875347,
+     "spend_total": 0.4898971845842197,
      "spend_slug": "google/gemini-3-8-flash",
      "spend_key": "google/gemini-3-8-flash",
      "ko": "Flash 계열 최상급. 장시간 소프트웨어 작업과 자율 에이전트를 낮은 가격에.",
@@ -2710,9 +2705,9 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "writing": 0.005848799801089855
+      "writing": 0.005626946563802429
      },
-     "spend_total": 0.018552205048002424,
+     "spend_total": 0.017776703004385018,
      "spend_slug": "google/gemini-3-7-flash",
      "spend_key": "google/gemini-3-7-flash",
      "ko": "Google의 범용 모델. 컨텍스트 1M 토큰. 입력 $1.5 / 출력 $7.5 (100만 토큰당). 추론·비전·PDF·음성·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -2751,6 +2746,12 @@
      "audio_out": false,
      "image_out": false,
      "video_out": false,
+     "spend": {
+      "coding": 0.0031055017901294754
+     },
+     "spend_total": 0.02161282810043801,
+     "spend_slug": "google/gemini-3-5-flash-lite",
+     "spend_key": "google/gemini-3-5-flash-lite",
      "ko": "멀티모달 추론·도구 사용·비용의 균형을 맞춘 초경량 모델.",
      "ko_hl": "추론",
      "strengths": [
@@ -2867,9 +2868,9 @@
      "image_out": true,
      "video_out": false,
      "spend": {
-      "writing": 0.007813127677541875
+      "writing": 0.00778400366947395
      },
-     "spend_total": 0.02478298995855012,
+     "spend_total": 0.024591298290875342,
      "spend_slug": "google/gemini-3-1-flash-lite",
      "spend_key": "google/gemini-3-1-flash-lite",
      "ko": "구글 경량 이미지 생성·편집 모델. 저렴한 가격으로 빠른 이미지 작업.",
@@ -3041,7 +3042,7 @@
      "context": 1048576,
      "max_output": 65536,
      "cost_in": 1.5,
-     "cost_out": 9,
+     "cost_out": 7.5,
      "cost_cache_read": 0.15,
      "vision": true,
      "pdf": true,
@@ -3049,7 +3050,13 @@
      "audio_out": false,
      "image_out": false,
      "video_out": false,
-     "ko": "Google의 범용 모델. 컨텍스트 1M 토큰. 입력 $1.5 / 출력 $9 (100만 토큰당). 추론·비전·PDF·음성·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
+     "spend": {
+      "coding": 0.0031055017901294754
+     },
+     "spend_total": 0.02161282810043801,
+     "spend_slug": "google/gemini-3-5-flash-lite",
+     "spend_key": "google/gemini-3-5-flash-lite",
+     "ko": "Google의 범용 모델. 컨텍스트 1M 토큰. 입력 $1.5 / 출력 $7.5 (100만 토큰당). 추론·비전·PDF·음성·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
      "ko_hl": "음성",
      "strengths": [],
      "tasks": [],
@@ -3086,9 +3093,9 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "writing": 0.007813127677541875
+      "writing": 0.00778400366947395
      },
-     "spend_total": 0.02478298995855012,
+     "spend_total": 0.024591298290875342,
      "spend_slug": "google/gemini-3-1-flash-lite",
      "spend_key": "google/gemini-3-1-flash-lite",
      "ko": "Google의 범용 모델. 컨텍스트 1M 토큰. 입력 $0.25 / 출력 $1.5 (100만 토큰당). 추론·비전·PDF·음성·도구 호출 지원. 저렴한 가격이 장점입니다. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -3420,10 +3427,10 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "writing": 0.012406818494605808,
-      "agent": 0.022688287757569113
+      "writing": 0.012362927847917145,
+      "agent": 0.022278040390309995
      },
-     "spend_total": 0.10698709509527454,
+     "spend_total": 0.1053717810976823,
      "spend_slug": "google/gemini-3-flash-preview",
      "spend_key": "google/gemini-3-flash-preview",
      "ko": "Google의 범용 모델. 컨텍스트 1M 토큰. 입력 $0.5 / 출력 $3 (100만 토큰당). 추론·비전·PDF·음성·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -3791,9 +3798,9 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "research": 0.003543311254758153
+      "research": 0.004327215796447204
      },
-     "spend_total": 0.019610690022287807,
+     "spend_total": 0.0238903326479455,
      "spend_slug": "x-ai/grok-4-7",
      "spend_key": "x-ai/grok-4-7",
      "ko": "xAI 최전선 모델. 장시간 에이전트·코딩·지식 작업·시각 프로젝트를 함께 노림.",
@@ -4216,8 +4223,8 @@
      "audio_out": false,
      "image_out": false,
      "video_out": false,
-     "pop": 4610000000000,
-     "pop_rank": 10,
+     "pop": 5590000000000,
+     "pop_rank": 8,
      "pop_chg": "&gt;999%",
      "pop_name": "Muse Ember 1.1",
      "ko": "Meta의 범용 모델. 컨텍스트 1M 토큰. 입력 $0.07 / 출력 $0.35 (100만 토큰당). 추론·비전·PDF·음성·도구 호출 지원. 저렴한 가격이 장점입니다. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -4293,9 +4300,9 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "agent": 0.007188049311423363
+      "agent": 0.007037001791847273
      },
-     "spend_total": 0.021427346779135922,
+     "spend_total": 0.02094693559797032,
      "spend_slug": "meta/muse-wonder",
      "spend_key": "meta/muse-wonder",
      "ko": "Meta의 최전선 멀티모달 추론 모델. 개인·업무용 에이전트와 장시간 작업 지향.",
@@ -5952,9 +5959,9 @@
      "audio_out": false,
      "image_out": false,
      "video_out": false,
-     "pop": 44000000000000,
+     "pop": 39500000000000,
      "pop_rank": 2,
-     "pop_chg": "-49%",
+     "pop_chg": "-53%",
      "pop_name": "DeepSeek V4.1 Flash 1017",
      "ko": "V4.1 Flash 업데이트판. 추론·코딩·에이전트·시각 이해를 크게 개선한 초저가 모델.",
      "ko_hl": "코딩",
@@ -6036,9 +6043,9 @@
      "audio_out": false,
      "image_out": false,
      "video_out": false,
-     "pop": 121000000000000,
+     "pop": 131000000000000,
      "pop_rank": 1,
-     "pop_chg": "&gt;999%",
+     "pop_chg": "+956%",
      "pop_name": "DeepSeek V4.1 Flash 1214",
      "ko": "DeepSeek의 범용 모델. 컨텍스트 1M 토큰. 입력 $0.15 / 출력 $0.6 (100만 토큰당). 오픈웨이트로 자체 서버 설치가 가능합니다. 추론·비전·도구 호출 지원.",
      "ko_hl": "오픈웨이트",
@@ -6077,9 +6084,9 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "writing": 0.028703725742523587
+      "writing": 0.021975023152852217
      },
-     "spend_total": 0.09104729580891022,
+     "spend_total": 0.06942370176672863,
      "spend_slug": "deepseek/deepseek-v4-pro",
      "spend_key": "deepseek/deepseek-v4-pro",
      "ko": "100만 토큰 컨텍스트에 사고/비사고 모드를 모두 지원하는 DeepSeek 주력. 오픈웨이트.",
@@ -6136,18 +6143,18 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "coding": 0.129133649925705,
-      "research": 0.17221776095478256,
-      "cheap": 0.10795518104634833,
-      "writing": 0.1116111197606236,
-      "agent": 0.07686216867216891
+      "coding": 0.12923019943354977,
+      "research": 0.17203540729120706,
+      "cheap": 0.1095857928868181,
+      "writing": 0.11043000393352974,
+      "agent": 0.07745997567395549
      },
-     "spend_total": 2.6606541525221354,
+     "spend_total": 2.6562575023638515,
      "spend_slug": "moonshotai/kimi-k3-1-pro",
      "spend_key": "moonshotai/kimi-k3-1-pro",
-     "pop": 4800000000000,
+     "pop": 4710000000000,
      "pop_rank": 9,
-     "pop_chg": "-42%",
+     "pop_chg": "-37%",
      "pop_name": "Kimi K3.1 Pro",
      "ko": "100만 컨텍스트·상시 추론의 멀티모달 Kimi. 코딩, 3D 제작, 금융 리서치를 겨냥.",
      "ko_hl": "코딩",
@@ -6195,13 +6202,13 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "coding": 0.129133649925705,
-      "research": 0.17221776095478256,
-      "cheap": 0.10795518104634833,
-      "writing": 0.1116111197606236,
-      "agent": 0.07686216867216891
+      "coding": 0.12923019943354977,
+      "research": 0.17203540729120706,
+      "cheap": 0.1095857928868181,
+      "writing": 0.11043000393352974,
+      "agent": 0.07745997567395549
      },
-     "spend_total": 2.6606541525221354,
+     "spend_total": 2.6562575023638515,
      "spend_slug": "moonshotai/kimi-k3-1-pro",
      "spend_key": "moonshotai/kimi-k3-1-pro",
      "ko": "Moonshot (Kimi)의 범용 모델. 컨텍스트 1M 토큰. 입력 $4 / 출력 $20 (100만 토큰당). 오픈웨이트로 자체 서버 설치가 가능합니다. 추론·비전·도구 호출 지원.",
@@ -6241,10 +6248,9 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "coding": 0.007161147689808155,
-      "research": 0.003199630963076742
+      "coding": 0.0068038718300975
      },
-     "spend_total": 0.06760915999244639,
+     "spend_total": 0.047351739660462064,
      "spend_slug": "moonshotai/kimi-k3",
      "spend_key": "moonshotai/kimi-k3",
      "ko": "사고 강도를 켜고 끌 수 있는 100만 컨텍스트 멀티모달 모델. 장시간 에이전트 작업용.",
@@ -7726,13 +7732,13 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "coding": 0.031011380747244962,
-      "research": 0.008761967098436487,
-      "agent": 0.015625501768161906,
-      "cheap": 0.0219377480681613,
-      "writing": 0.021961532230914026
+      "coding": 0.03165531294520868,
+      "research": 0.008903460175444917,
+      "agent": 0.015351507372105482,
+      "cheap": 0.02203739342016502,
+      "writing": 0.021956327555581853
      },
-     "spend_total": 0.42645364633091876,
+     "spend_total": 0.43029903907162237,
      "spend_slug": "z-ai/glm-5-4",
      "spend_key": "z-ai/glm-5-4",
      "ko": "Zhipu (GLM)의 범용 모델. 컨텍스트 1M 토큰. 입력 $1.19516 / 출력 $4.18306 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -7772,12 +7778,12 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "research": 0.007066023755097965,
-      "writing": 0.008705527776232937,
-      "cheap": 0.028815948695504173,
-      "agent": 0.007762959412109673
+      "research": 0.006554938618049824,
+      "cheap": 0.028428305621040862,
+      "writing": 0.008695155271803619,
+      "agent": 0.007492193642567528
      },
-     "spend_total": 0.14979187950601539,
+     "spend_total": 0.1450126455039019,
      "spend_slug": "z-ai/glm-5-3-flash",
      "spend_key": "z-ai/glm-5-3-flash",
      "ko": "Zhipu (GLM)의 범용 모델. 컨텍스트 1M 토큰. 입력 $0.29943 / 출력 $1.04801 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 저렴한 가격이 장점입니다. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -7817,12 +7823,12 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "research": 0.007066023755097965,
-      "writing": 0.008705527776232937,
-      "cheap": 0.028815948695504173,
-      "agent": 0.007762959412109673
+      "research": 0.006554938618049824,
+      "cheap": 0.028428305621040862,
+      "writing": 0.008695155271803619,
+      "agent": 0.007492193642567528
      },
-     "spend_total": 0.14979187950601539,
+     "spend_total": 0.1450126455039019,
      "spend_slug": "z-ai/glm-5-3-flash",
      "spend_key": "z-ai/glm-5-3-flash",
      "ko": "Zhipu (GLM)의 범용 모델. 컨텍스트 1M 토큰. 입력 $0.29879 / 출력 $1.04577 (100만 토큰당). 오픈웨이트로 자체 서버 설치가 가능합니다. 추론·비전·PDF·도구 호출 지원.",
@@ -7862,17 +7868,17 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "research": 0.007066023755097965,
-      "writing": 0.008705527776232937,
-      "cheap": 0.028815948695504173,
-      "agent": 0.007762959412109673
+      "research": 0.006554938618049824,
+      "cheap": 0.028428305621040862,
+      "writing": 0.008695155271803619,
+      "agent": 0.007492193642567528
      },
-     "spend_total": 0.14979187950601539,
+     "spend_total": 0.1450126455039019,
      "spend_slug": "z-ai/glm-5-3-flash",
      "spend_key": "z-ai/glm-5-3-flash",
-     "pop": 8420000000000,
-     "pop_rank": 5,
-     "pop_chg": "-41%",
+     "pop": 7730000000000,
+     "pop_rank": 6,
+     "pop_chg": "-43%",
      "pop_name": "GLM 5.3 Flash",
      "ko": "GLM-5.3 계열의 저가·고속 버전. 코딩과 에이전트를 대량으로 돌릴 때.",
      "ko_hl": "코딩",
@@ -7918,12 +7924,12 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "coding": 0.037576279931705314,
-      "writing": 0.01821809014772394,
-      "research": 0.025578776610731217,
-      "agent": 0.006205096219936149
+      "coding": 0.036245599351989614,
+      "writing": 0.01821436024813557,
+      "research": 0.018248394306514103,
+      "agent": 0.005850570672517672
      },
-     "spend_total": 0.47969233195786076,
+     "spend_total": 0.4279589972895357,
      "spend_slug": "z-ai/glm-5-3",
      "spend_key": "z-ai/glm-5-3",
      "ko": "장시간 코딩·에이전트·복잡한 프로젝트 수행을 겨냥한 GLM 플래그십. 오픈웨이트.",
@@ -7971,9 +7977,9 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "writing": 0.014837841791128514
+      "writing": 0.014850765601774903
      },
-     "spend_total": 0.04706515742384302,
+     "spend_total": 0.04691667967646244,
      "spend_slug": "z-ai/glm-5-2",
      "spend_key": "z-ai/glm-5-2",
      "ko": "Zhipu (GLM)의 범용 모델. 컨텍스트 1M 토큰. 입력 $1.19516 / 출력 $4.18306 (100만 토큰당). 오픈웨이트로 자체 서버 설치가 가능합니다. 추론·도구 호출 지원.",
@@ -8092,13 +8098,13 @@
      "image_out": false,
      "video_out": false,
      "spend": {
-      "coding": 0.031011380747244962,
-      "research": 0.008761967098436487,
-      "agent": 0.015625501768161906,
-      "cheap": 0.0219377480681613,
-      "writing": 0.021961532230914026
+      "coding": 0.03165531294520868,
+      "research": 0.008903460175444917,
+      "agent": 0.015351507372105482,
+      "cheap": 0.02203739342016502,
+      "writing": 0.021956327555581853
      },
-     "spend_total": 0.42645364633091876,
+     "spend_total": 0.43029903907162237,
      "spend_slug": "z-ai/glm-5-4",
      "spend_key": "z-ai/glm-5-4",
      "ko": "Zhipu (GLM)의 범용 모델. 컨텍스트 203K 토큰. 입력 $0.59758 / 출력 $2.68911 (100만 토큰당). 오픈웨이트로 자체 서버 설치가 가능합니다. 추론·도구 호출 지원.",
@@ -8577,9 +8583,9 @@
      "audio_out": false,
      "image_out": false,
      "video_out": false,
-     "pop": 18000000000000,
+     "pop": 17700000000000,
      "pop_rank": 10,
-     "pop_chg": "-5%",
+     "pop_chg": "-9%",
      "pop_name": "MiniMax M3.1 Flash",
      "ko": "100만 컨텍스트에 사고 깊이를 조절할 수 있는 멀티모달 코딩 모델. 오픈웨이트.",
      "ko_hl": "오픈웨이트",
@@ -9766,12 +9772,12 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "research": 0.008375696136809035,
-    "cheap": 0.03169898713934896,
-    "agent": 0.008920539501052852,
-    "writing": 0.020916594960574932
+    "research": 0.008310383542532473,
+    "cheap": 0.03193728056060402,
+    "agent": 0.008951410947079144,
+    "writing": 0.02142210441224555
    },
-   "spend_total": 0.20522014374141415,
+   "spend_total": 0.2065439586436218,
    "spend_slug": "openai/gpt-6-luna",
    "spend_key": "openai/gpt-6-luna",
    "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $0.1 / 출력 $0.5 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 저렴한 가격이 장점입니다. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -9811,9 +9817,9 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "agent": 0.018552611352745066
+    "agent": 0.01831998693372749
    },
-   "spend_total": 0.05530474540318419,
+   "spend_total": 0.05453282488872445,
    "spend_slug": "openai/gpt-6-1-terra",
    "spend_key": "openai/gpt-6-1-terra",
    "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $1 / 출력 $5 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -9853,10 +9859,10 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "coding": 0.01350997387788112,
-    "agent": 0.010970499608813179
+    "coding": 0.01873159490809459,
+    "agent": 0.011266145574438948
    },
-   "spend_total": 0.12684344281822588,
+   "spend_total": 0.16389883112900583,
    "spend_slug": "openai/gpt-6-3-astra",
    "spend_key": "openai/gpt-6-3-astra",
    "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $8 / 출력 $40 (100만 토큰당). 추론·비전·PDF·음성·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -9896,10 +9902,10 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "coding": 0.01350997387788112,
-    "agent": 0.010970499608813179
+    "coding": 0.01873159490809459,
+    "agent": 0.011266145574438948
    },
-   "spend_total": 0.12684344281822588,
+   "spend_total": 0.16389883112900583,
    "spend_slug": "openai/gpt-6-3-astra",
    "spend_key": "openai/gpt-6-3-astra",
    "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $8 / 출력 $40 (100만 토큰당). 추론·비전·PDF·음성·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -9939,10 +9945,10 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "research": 0.004149294378422038,
-    "coding": 0.005511515504052627
+    "research": 0.0043002811577695825,
+    "coding": 0.005442263258786517
    },
-   "spend_total": 0.0613701029146415,
+   "spend_total": 0.061617213965969364,
    "spend_slug": "openai/gpt-6-astra",
    "spend_key": "openai/gpt-6-astra",
    "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $10 / 출력 $50 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -9982,11 +9988,11 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "research": 0.013856865555158823,
-    "cheap": 0.05445314810133449,
-    "coding": 0.01687439633397714
+    "research": 0.017116809657412455,
+    "cheap": 0.05315532926091314,
+    "coding": 0.016498585323086835
    },
-   "spend_total": 0.3075250234917823,
+   "spend_total": 0.3197379730855839,
    "spend_slug": "openai/gpt-6-1-sol",
    "spend_key": "openai/gpt-6-1-sol",
    "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $2 / 출력 $10 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -10026,12 +10032,12 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "coding": 0.026832027399967776,
-    "research": 0.022636395787944942,
-    "agent": 0.008063198142009459,
-    "writing": 0.006366101290138123
+    "coding": 0.02585204029414205,
+    "research": 0.02269274347516948,
+    "agent": 0.007710702080602428,
+    "writing": 0.00626677582722584
    },
-   "spend_total": 0.35648382262108036,
+   "spend_total": 0.34795384966105514,
    "spend_slug": "openai/gpt-6-2-astra",
    "spend_key": "openai/gpt-6-2-astra",
    "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $8 / 출력 $40 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -10071,11 +10077,11 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "coding": 0.037535840926851465,
-    "research": 0.012018548255102155,
-    "agent": 0.02119049857261377
+    "coding": 0.038604905859057397,
+    "research": 0.017851410579503305,
+    "agent": 0.02157823556367722
    },
-   "spend_total": 0.3912443764177285,
+   "spend_total": 0.4314602513336441,
    "spend_slug": "openai/gpt-6-2-sol",
    "spend_key": "openai/gpt-6-2-sol",
    "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $2 / 출력 $10 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -10115,12 +10121,12 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "coding": 0.026832027399967776,
-    "research": 0.022636395787944942,
-    "agent": 0.008063198142009459,
-    "writing": 0.006366101290138123
+    "coding": 0.02585204029414205,
+    "research": 0.02269274347516948,
+    "agent": 0.007710702080602428,
+    "writing": 0.00626677582722584
    },
-   "spend_total": 0.35648382262108036,
+   "spend_total": 0.34795384966105514,
    "spend_slug": "openai/gpt-6-2-astra",
    "spend_key": "openai/gpt-6-2-astra",
    "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $8 / 출력 $40 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -10160,11 +10166,11 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "coding": 0.037535840926851465,
-    "research": 0.012018548255102155,
-    "agent": 0.02119049857261377
+    "coding": 0.038604905859057397,
+    "research": 0.017851410579503305,
+    "agent": 0.02157823556367722
    },
-   "spend_total": 0.3912443764177285,
+   "spend_total": 0.4314602513336441,
    "spend_slug": "openai/gpt-6-2-sol",
    "spend_key": "openai/gpt-6-2-sol",
    "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $2 / 출력 $10 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -10204,9 +10210,9 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "agent": 0.018552611352745066
+    "agent": 0.01831998693372749
    },
-   "spend_total": 0.05530474540318419,
+   "spend_total": 0.05453282488872445,
    "spend_slug": "openai/gpt-6-1-terra",
    "spend_key": "openai/gpt-6-1-terra",
    "ko": "시각 추론·정밀한 컴퓨터 사용·자연스러운 문장에 특화된 빠른 모델.",
@@ -10254,11 +10260,11 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "research": 0.013856865555158823,
-    "cheap": 0.05445314810133449,
-    "coding": 0.01687439633397714
+    "research": 0.017116809657412455,
+    "cheap": 0.05315532926091314,
+    "coding": 0.016498585323086835
    },
-   "spend_total": 0.3075250234917823,
+   "spend_total": 0.3197379730855839,
    "spend_slug": "openai/gpt-6-1-sol",
    "spend_key": "openai/gpt-6-1-sol",
    "ko": "Astra에 근접한 성능을 절반 가격에. 복잡한 코딩·에이전트 작업의 실용적 주력.",
@@ -10305,17 +10311,17 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "research": 0.008375696136809035,
-    "cheap": 0.03169898713934896,
-    "agent": 0.008920539501052852,
-    "writing": 0.020916594960574932
+    "research": 0.008310383542532473,
+    "cheap": 0.03193728056060402,
+    "agent": 0.008951410947079144,
+    "writing": 0.02142210441224555
    },
-   "spend_total": 0.20522014374141415,
+   "spend_total": 0.2065439586436218,
    "spend_slug": "openai/gpt-6-luna",
    "spend_key": "openai/gpt-6-luna",
-   "pop": 8189999999999.999,
-   "pop_rank": 6,
-   "pop_chg": "-5%",
+   "pop": 8100000000000,
+   "pop_rank": 4,
+   "pop_chg": "-6%",
    "pop_name": "GPT-6 Luna",
    "ko": "OpenAI에서 가장 저렴하고 빠른 모델. 대량·반복 작업용.",
    "ko_hl": "저렴",
@@ -10360,9 +10366,9 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "research": 0.003279614245704241
+    "research": 0.0032329000063300146
    },
-   "spend_total": 0.018151241519868945,
+   "spend_total": 0.017848672264549843,
    "spend_slug": "openai/gpt-6-sol",
    "spend_key": "openai/gpt-6-sol",
    "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $2 / 출력 $10 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -10402,10 +10408,10 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "research": 0.004149294378422038,
-    "coding": 0.005511515504052627
+    "research": 0.0043002811577695825,
+    "coding": 0.005442263258786517
    },
-   "spend_total": 0.0613701029146415,
+   "spend_total": 0.061617213965969364,
    "spend_slug": "openai/gpt-6-astra",
    "spend_key": "openai/gpt-6-astra",
    "ko": "OpenAI 최상위 모델. 복잡한 추론·코딩·컴퓨터 사용·리서치·문서 작업을 한 모델로 처리하려는 '만능 최상급'.",
@@ -10526,9 +10532,9 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "research": 0.004672350989112009
+    "research": 0.004560953272990119
    },
-   "spend_total": 0.025859434956430175,
+   "spend_total": 0.025180785061131437,
    "spend_slug": "openai/gpt-5-6-luna",
    "spend_key": "openai/gpt-5-6-luna",
    "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $5 / 출력 $30 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -10568,9 +10574,9 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "research": 0.004672350989112009
+    "research": 0.004560953272990119
    },
-   "spend_total": 0.025859434956430175,
+   "spend_total": 0.025180785061131437,
    "spend_slug": "openai/gpt-5-6-luna",
    "spend_key": "openai/gpt-5-6-luna",
    "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $0.2 / 출력 $1.2 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 저렴한 가격이 장점입니다. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -10610,9 +10616,9 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "research": 0.0024714791104049694
+    "research": 0.002337463977117004
    },
-   "spend_total": 0.013678564271097206,
+   "spend_total": 0.012905016664933556,
    "spend_slug": "openai/gpt-5-6-sol",
    "spend_key": "openai/gpt-5-6-sol",
    "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $5 / 출력 $30 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -10652,9 +10658,9 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "research": 0.005058574122485474
+    "research": 0.00494420733882363
    },
-   "spend_total": 0.027997012381459605,
+   "spend_total": 0.027296710763047582,
    "spend_slug": "openai/gpt-5-6-terra",
    "spend_key": "openai/gpt-5-6-terra",
    "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $2 / 출력 $12 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -10694,9 +10700,9 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "research": 0.005155758197513451
+    "research": 0.005118312692276852
    },
-   "spend_total": 0.028534884059517002,
+   "spend_total": 0.028257937335847732,
    "spend_slug": "openai/gpt-5-5-pro",
    "spend_key": "openai/gpt-5-5-pro",
    "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $5 / 출력 $30 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -10736,9 +10742,9 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "research": 0.005155758197513451
+    "research": 0.005118312692276852
    },
-   "spend_total": 0.028534884059517002,
+   "spend_total": 0.028257937335847732,
    "spend_slug": "openai/gpt-5-5-pro",
    "spend_key": "openai/gpt-5-5-pro",
    "ko": "OpenAI의 범용 모델. 컨텍스트 1.1M 토큰. 입력 $30 / 출력 $180 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -11113,9 +11119,9 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "writing": 0.012920784247381951
+    "writing": 0.01306041365900581
    },
-   "spend_total": 0.04098431248984838,
+   "spend_total": 0.041260582821968234,
    "spend_slug": "openai/gpt-4-1-mini-2025-04-14",
    "spend_key": "openai/gpt-4-1-mini-2025-04-14",
    "ko": "OpenAI의 범용 모델. 컨텍스트 1M 토큰. 입력 $2 / 출력 $8 (100만 토큰당). 비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -11155,9 +11161,9 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "writing": 0.012920784247381951
+    "writing": 0.01306041365900581
    },
-   "spend_total": 0.04098431248984838,
+   "spend_total": 0.041260582821968234,
    "spend_slug": "openai/gpt-4-1-mini-2025-04-14",
    "spend_key": "openai/gpt-4-1-mini-2025-04-14",
    "ko": "OpenAI의 범용 모델. 컨텍스트 1M 토큰. 입력 $0.4 / 출력 $1.6 (100만 토큰당). 비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -11341,9 +11347,9 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "research": 0.006707153981936774
+    "research": 0.006607687352464361
    },
-   "spend_total": 0.03712118643116298,
+   "spend_total": 0.036480697129457784,
    "spend_slug": "anthropic/claude-opus-5",
    "spend_key": "anthropic/claude-opus-5",
    "ko": "Anthropic의 범용 모델. 컨텍스트 1M 토큰. 입력 $4 / 출력 $20 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -11383,9 +11389,9 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "agent": 0.01797169419381355
+    "agent": 0.017535998677233405
    },
-   "spend_total": 0.05357304979633934,
+   "spend_total": 0.052199139037262456,
    "spend_slug": "anthropic/claude-sonnet-5",
    "spend_key": "anthropic/claude-sonnet-5",
    "ko": "Anthropic의 범용 모델. 컨텍스트 1M 토큰. 입력 $2 / 출력 $10 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -11425,13 +11431,13 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "coding": 0.09801523212600369,
-    "writing": 0.06210086846238356,
-    "research": 0.07314714984697525,
-    "agent": 0.04518023157538982,
-    "cheap": 0.043436364052572736
+    "coding": 0.0975872070134804,
+    "research": 0.07326173953223,
+    "writing": 0.06370809939339,
+    "agent": 0.046144232350387254,
+    "cheap": 0.04317363814962169
    },
-   "spend_total": 1.5098305175885316,
+   "spend_total": 1.5119398035514042,
    "spend_slug": "anthropic/claude-fable-5-2",
    "spend_key": "anthropic/claude-fable-5-2",
    "ko": "Anthropic의 범용 모델. 컨텍스트 1M 토큰. 입력 $8 / 출력 $40 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -11471,10 +11477,10 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "cheap": 0.011332424056148309,
-    "agent": 0.006748116082937393
+    "cheap": 0.01135068293235397,
+    "agent": 0.006758766371001256
    },
-   "spend_total": 0.04368442859443239,
+   "spend_total": 0.04369642679258062,
    "spend_slug": "anthropic/claude-haiku-5-5",
    "spend_key": "anthropic/claude-haiku-5-5",
    "ko": "빠른 응답·분류·가벼운 에이전트용 소형 모델. Claude 계열에서 가장 저렴.",
@@ -11520,13 +11526,13 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "coding": 0.07520716671622688,
-    "research": 0.10971177078427519,
-    "cheap": 0.1075487300510869,
-    "writing": 0.09503472122800705,
-    "agent": 0.1347968666361056
+    "coding": 0.07516216633386483,
+    "research": 0.10968932284258875,
+    "cheap": 0.10856177794706894,
+    "writing": 0.09539926931358417,
+    "agent": 0.13480533913582157
    },
-   "spend_total": 2.058214359799085,
+   "spend_total": 2.0568467440818363,
    "spend_slug": "anthropic/claude-sonnet-5-5",
    "spend_key": "anthropic/claude-sonnet-5-5",
    "ko": "일상 코딩·에이전트·지식 작업의 '가성비 주력'. Claude를 기본으로 쓸 때 가장 무난한 선택.",
@@ -11575,18 +11581,18 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "coding": 0.2697941622533502,
-    "research": 0.24412699742526986,
-    "cheap": 0.19224592652137729,
-    "writing": 0.18703235256983927,
-    "agent": 0.3407691698924818
+    "coding": 0.2696982969417383,
+    "research": 0.24168166592692808,
+    "cheap": 0.192227888695268,
+    "writing": 0.18844197631389717,
+    "agent": 0.34105634727515405
    },
-   "spend_total": 5.2400317393685345,
+   "spend_total": 5.221126720261451,
    "spend_slug": "anthropic/claude-opus-5-5",
    "spend_key": "anthropic/claude-opus-5-5",
-   "pop": 8570000000000,
-   "pop_rank": 4,
-   "pop_chg": "-23%",
+   "pop": 8020000000000,
+   "pop_rank": 5,
+   "pop_chg": "-26%",
    "pop_name": "Claude Opus 5.5",
    "ko": "장시간 이어지는 에이전트형 코딩과 전문 지식 작업에 맞춘 Opus. Fable보다 저렴하면서 코딩에 강함.",
    "ko_hl": "코딩",
@@ -11632,12 +11638,6 @@
    "audio_out": false,
    "image_out": false,
    "video_out": false,
-   "spend": {
-    "coding": 0.0045351326773471895
-   },
-   "spend_total": 0.03160189004717057,
-   "spend_slug": "anthropic/claude-fable-5-1",
-   "spend_key": "anthropic/claude-fable-5-1",
    "ko": "긴 호흡의 에이전트 작업과 까다로운 추론을 위한 Claude 최상위 계열. 창작·분석에도 강점.",
    "ko_hl": "창작·분석",
    "strengths": [
@@ -11684,9 +11684,9 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "research": 0.006707153981936774
+    "research": 0.006607687352464361
    },
-   "spend_total": 0.03712118643116298,
+   "spend_total": 0.036480697129457784,
    "spend_slug": "anthropic/claude-opus-5",
    "spend_key": "anthropic/claude-opus-5",
    "ko": "Anthropic의 범용 모델. 컨텍스트 1M 토큰. 입력 $5 / 출력 $25 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -11726,9 +11726,9 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "agent": 0.01797169419381355
+    "agent": 0.017535998677233405
    },
-   "spend_total": 0.05357304979633934,
+   "spend_total": 0.052199139037262456,
    "spend_slug": "anthropic/claude-sonnet-5",
    "spend_key": "anthropic/claude-sonnet-5",
    "ko": "Anthropic의 범용 모델. 컨텍스트 1M 토큰. 입력 $2 / 출력 $10 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -11768,13 +11768,13 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "coding": 0.09801523212600369,
-    "writing": 0.06210086846238356,
-    "research": 0.07314714984697525,
-    "agent": 0.04518023157538982,
-    "cheap": 0.043436364052572736
+    "coding": 0.0975872070134804,
+    "research": 0.07326173953223,
+    "writing": 0.06370809939339,
+    "agent": 0.046144232350387254,
+    "cheap": 0.04317363814962169
    },
-   "spend_total": 1.5098305175885316,
+   "spend_total": 1.5119398035514042,
    "spend_slug": "anthropic/claude-fable-5-2",
    "spend_key": "anthropic/claude-fable-5-2",
    "ko": "Anthropic의 범용 모델. 컨텍스트 1M 토큰. 입력 $10 / 출력 $50 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -12142,13 +12142,13 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "coding": 0.12247974750912559,
-    "research": 0.1398225292179767,
-    "cheap": 0.11032491943116811,
-    "writing": 0.08230456750295416,
-    "agent": 0.10848341717501211
+    "coding": 0.12411903740225483,
+    "research": 0.1411298113627525,
+    "cheap": 0.11051202665948207,
+    "writing": 0.0895561396495993,
+    "agent": 0.11127248225942214
    },
-   "spend_total": 2.4412255575624178,
+   "spend_total": 2.4866862816463526,
    "spend_slug": "google/gemini-4-neon",
    "spend_key": "google/gemini-4-neon",
    "ko": "Google의 범용 모델. 컨텍스트 1M 토큰. 입력 $3 / 출력 $15 (100만 토큰당). 추론·비전·PDF·음성·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -12188,10 +12188,10 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "writing": 0.00819050538018592,
-    "research": 0.010174607567811267
+    "research": 0.006411498293580883,
+    "writing": 0.008418865879963587
    },
-   "spend_total": 0.08229205708413652,
+   "spend_total": 0.06199450858453911,
    "spend_slug": "google/gemini-4-hydrogen",
    "spend_key": "google/gemini-4-hydrogen",
    "ko": "Google의 범용 모델. 컨텍스트 1M 토큰. 입력 $1.5 / 출력 $7.5 (100만 토큰당). 추론·비전·PDF·음성·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -12231,13 +12231,13 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "writing": 0.03578698411366752,
-    "research": 0.03321560992801529,
-    "coding": 0.02010622941951488,
-    "cheap": 0.010079343006100971,
-    "agent": 0.008046162076237031
+    "writing": 0.03531174336150824,
+    "research": 0.03252837064601516,
+    "coding": 0.019525945808393032,
+    "cheap": 0.010943753325368255,
+    "agent": 0.007980610244931038
    },
-   "spend_total": 0.48240194694856475,
+   "spend_total": 0.4735242017277341,
    "spend_slug": "google/gemini-4-carbon",
    "spend_key": "google/gemini-4-carbon",
    "ko": "Google의 범용 모델. 컨텍스트 1M 토큰. 입력 $4 / 출력 $20 (100만 토큰당). 추론·비전·PDF·음성·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -12277,12 +12277,12 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "writing": 0.08262343353669695,
-    "cheap": 0.02311591637295599,
-    "research": 0.010989814692043876,
-    "agent": 0.032888840416161316
+    "cheap": 0.022630322821835268,
+    "writing": 0.0813545107448552,
+    "research": 0.01078029685568497,
+    "agent": 0.031753754060745855
    },
-   "spend_total": 0.46901844321979574,
+   "spend_total": 0.4580621627831176,
    "spend_slug": "google/gemini-4-argon",
    "spend_key": "google/gemini-4-argon",
    "ko": "구글 최상위 추론 모델. 대규모 소프트웨어 엔지니어링·수학·과학·장시간 자율 작업에 특화.",
@@ -12331,11 +12331,12 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "cheap": 0.055465650928434994,
-    "writing": 0.08464351304409627,
-    "agent": 0.02965890486824223
+    "cheap": 0.055857242510451044,
+    "writing": 0.08391384244178238,
+    "agent": 0.02968710522638525,
+    "research": 0.003694946659502355
    },
-   "spend_total": 0.47225295498875347,
+   "spend_total": 0.4898971845842197,
    "spend_slug": "google/gemini-3-8-flash",
    "spend_key": "google/gemini-3-8-flash",
    "ko": "Flash 계열 최상급. 장시간 소프트웨어 작업과 자율 에이전트를 낮은 가격에.",
@@ -12420,9 +12421,9 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "writing": 0.005848799801089855
+    "writing": 0.005626946563802429
    },
-   "spend_total": 0.018552205048002424,
+   "spend_total": 0.017776703004385018,
    "spend_slug": "google/gemini-3-7-flash",
    "spend_key": "google/gemini-3-7-flash",
    "ko": "Google의 범용 모델. 컨텍스트 1M 토큰. 입력 $1.5 / 출력 $7.5 (100만 토큰당). 추론·비전·PDF·음성·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -12461,6 +12462,12 @@
    "audio_out": false,
    "image_out": false,
    "video_out": false,
+   "spend": {
+    "coding": 0.0031055017901294754
+   },
+   "spend_total": 0.02161282810043801,
+   "spend_slug": "google/gemini-3-5-flash-lite",
+   "spend_key": "google/gemini-3-5-flash-lite",
    "ko": "멀티모달 추론·도구 사용·비용의 균형을 맞춘 초경량 모델.",
    "ko_hl": "추론",
    "strengths": [
@@ -12577,9 +12584,9 @@
    "image_out": true,
    "video_out": false,
    "spend": {
-    "writing": 0.007813127677541875
+    "writing": 0.00778400366947395
    },
-   "spend_total": 0.02478298995855012,
+   "spend_total": 0.024591298290875342,
    "spend_slug": "google/gemini-3-1-flash-lite",
    "spend_key": "google/gemini-3-1-flash-lite",
    "ko": "구글 경량 이미지 생성·편집 모델. 저렴한 가격으로 빠른 이미지 작업.",
@@ -12751,7 +12758,7 @@
    "context": 1048576,
    "max_output": 65536,
    "cost_in": 1.5,
-   "cost_out": 9,
+   "cost_out": 7.5,
    "cost_cache_read": 0.15,
    "vision": true,
    "pdf": true,
@@ -12759,7 +12766,13 @@
    "audio_out": false,
    "image_out": false,
    "video_out": false,
-   "ko": "Google의 범용 모델. 컨텍스트 1M 토큰. 입력 $1.5 / 출력 $9 (100만 토큰당). 추론·비전·PDF·음성·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
+   "spend": {
+    "coding": 0.0031055017901294754
+   },
+   "spend_total": 0.02161282810043801,
+   "spend_slug": "google/gemini-3-5-flash-lite",
+   "spend_key": "google/gemini-3-5-flash-lite",
+   "ko": "Google의 범용 모델. 컨텍스트 1M 토큰. 입력 $1.5 / 출력 $7.5 (100만 토큰당). 추론·비전·PDF·음성·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
    "ko_hl": "음성",
    "strengths": [],
    "tasks": [],
@@ -12796,9 +12809,9 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "writing": 0.007813127677541875
+    "writing": 0.00778400366947395
    },
-   "spend_total": 0.02478298995855012,
+   "spend_total": 0.024591298290875342,
    "spend_slug": "google/gemini-3-1-flash-lite",
    "spend_key": "google/gemini-3-1-flash-lite",
    "ko": "Google의 범용 모델. 컨텍스트 1M 토큰. 입력 $0.25 / 출력 $1.5 (100만 토큰당). 추론·비전·PDF·음성·도구 호출 지원. 저렴한 가격이 장점입니다. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -13130,10 +13143,10 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "writing": 0.012406818494605808,
-    "agent": 0.022688287757569113
+    "writing": 0.012362927847917145,
+    "agent": 0.022278040390309995
    },
-   "spend_total": 0.10698709509527454,
+   "spend_total": 0.1053717810976823,
    "spend_slug": "google/gemini-3-flash-preview",
    "spend_key": "google/gemini-3-flash-preview",
    "ko": "Google의 범용 모델. 컨텍스트 1M 토큰. 입력 $0.5 / 출력 $3 (100만 토큰당). 추론·비전·PDF·음성·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -13493,9 +13506,9 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "research": 0.003543311254758153
+    "research": 0.004327215796447204
    },
-   "spend_total": 0.019610690022287807,
+   "spend_total": 0.0238903326479455,
    "spend_slug": "x-ai/grok-4-7",
    "spend_key": "x-ai/grok-4-7",
    "ko": "xAI 최전선 모델. 장시간 에이전트·코딩·지식 작업·시각 프로젝트를 함께 노림.",
@@ -13910,8 +13923,8 @@
    "audio_out": false,
    "image_out": false,
    "video_out": false,
-   "pop": 4610000000000,
-   "pop_rank": 10,
+   "pop": 5590000000000,
+   "pop_rank": 8,
    "pop_chg": "&gt;999%",
    "pop_name": "Muse Ember 1.1",
    "ko": "Meta의 범용 모델. 컨텍스트 1M 토큰. 입력 $0.07 / 출력 $0.35 (100만 토큰당). 추론·비전·PDF·음성·도구 호출 지원. 저렴한 가격이 장점입니다. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -13987,9 +14000,9 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "agent": 0.007188049311423363
+    "agent": 0.007037001791847273
    },
-   "spend_total": 0.021427346779135922,
+   "spend_total": 0.02094693559797032,
    "spend_slug": "meta/muse-wonder",
    "spend_key": "meta/muse-wonder",
    "ko": "Meta의 최전선 멀티모달 추론 모델. 개인·업무용 에이전트와 장시간 작업 지향.",
@@ -15622,9 +15635,9 @@
    "audio_out": false,
    "image_out": false,
    "video_out": false,
-   "pop": 44000000000000,
+   "pop": 39500000000000,
    "pop_rank": 2,
-   "pop_chg": "-49%",
+   "pop_chg": "-53%",
    "pop_name": "DeepSeek V4.1 Flash 1017",
    "ko": "V4.1 Flash 업데이트판. 추론·코딩·에이전트·시각 이해를 크게 개선한 초저가 모델.",
    "ko_hl": "코딩",
@@ -15706,9 +15719,9 @@
    "audio_out": false,
    "image_out": false,
    "video_out": false,
-   "pop": 121000000000000,
+   "pop": 131000000000000,
    "pop_rank": 1,
-   "pop_chg": "&gt;999%",
+   "pop_chg": "+956%",
    "pop_name": "DeepSeek V4.1 Flash 1214",
    "ko": "DeepSeek의 범용 모델. 컨텍스트 1M 토큰. 입력 $0.15 / 출력 $0.6 (100만 토큰당). 오픈웨이트로 자체 서버 설치가 가능합니다. 추론·비전·도구 호출 지원.",
    "ko_hl": "오픈웨이트",
@@ -15747,9 +15760,9 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "writing": 0.028703725742523587
+    "writing": 0.021975023152852217
    },
-   "spend_total": 0.09104729580891022,
+   "spend_total": 0.06942370176672863,
    "spend_slug": "deepseek/deepseek-v4-pro",
    "spend_key": "deepseek/deepseek-v4-pro",
    "ko": "100만 토큰 컨텍스트에 사고/비사고 모드를 모두 지원하는 DeepSeek 주력. 오픈웨이트.",
@@ -15798,18 +15811,18 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "coding": 0.129133649925705,
-    "research": 0.17221776095478256,
-    "cheap": 0.10795518104634833,
-    "writing": 0.1116111197606236,
-    "agent": 0.07686216867216891
+    "coding": 0.12923019943354977,
+    "research": 0.17203540729120706,
+    "cheap": 0.1095857928868181,
+    "writing": 0.11043000393352974,
+    "agent": 0.07745997567395549
    },
-   "spend_total": 2.6606541525221354,
+   "spend_total": 2.6562575023638515,
    "spend_slug": "moonshotai/kimi-k3-1-pro",
    "spend_key": "moonshotai/kimi-k3-1-pro",
-   "pop": 4800000000000,
+   "pop": 4710000000000,
    "pop_rank": 9,
-   "pop_chg": "-42%",
+   "pop_chg": "-37%",
    "pop_name": "Kimi K3.1 Pro",
    "ko": "100만 컨텍스트·상시 추론의 멀티모달 Kimi. 코딩, 3D 제작, 금융 리서치를 겨냥.",
    "ko_hl": "코딩",
@@ -15857,13 +15870,13 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "coding": 0.129133649925705,
-    "research": 0.17221776095478256,
-    "cheap": 0.10795518104634833,
-    "writing": 0.1116111197606236,
-    "agent": 0.07686216867216891
+    "coding": 0.12923019943354977,
+    "research": 0.17203540729120706,
+    "cheap": 0.1095857928868181,
+    "writing": 0.11043000393352974,
+    "agent": 0.07745997567395549
    },
-   "spend_total": 2.6606541525221354,
+   "spend_total": 2.6562575023638515,
    "spend_slug": "moonshotai/kimi-k3-1-pro",
    "spend_key": "moonshotai/kimi-k3-1-pro",
    "ko": "Moonshot (Kimi)의 범용 모델. 컨텍스트 1M 토큰. 입력 $4 / 출력 $20 (100만 토큰당). 오픈웨이트로 자체 서버 설치가 가능합니다. 추론·비전·도구 호출 지원.",
@@ -15903,10 +15916,9 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "coding": 0.007161147689808155,
-    "research": 0.003199630963076742
+    "coding": 0.0068038718300975
    },
-   "spend_total": 0.06760915999244639,
+   "spend_total": 0.047351739660462064,
    "spend_slug": "moonshotai/kimi-k3",
    "spend_key": "moonshotai/kimi-k3",
    "ko": "사고 강도를 켜고 끌 수 있는 100만 컨텍스트 멀티모달 모델. 장시간 에이전트 작업용.",
@@ -17372,13 +17384,13 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "coding": 0.031011380747244962,
-    "research": 0.008761967098436487,
-    "agent": 0.015625501768161906,
-    "cheap": 0.0219377480681613,
-    "writing": 0.021961532230914026
+    "coding": 0.03165531294520868,
+    "research": 0.008903460175444917,
+    "agent": 0.015351507372105482,
+    "cheap": 0.02203739342016502,
+    "writing": 0.021956327555581853
    },
-   "spend_total": 0.42645364633091876,
+   "spend_total": 0.43029903907162237,
    "spend_slug": "z-ai/glm-5-4",
    "spend_key": "z-ai/glm-5-4",
    "ko": "Zhipu (GLM)의 범용 모델. 컨텍스트 1M 토큰. 입력 $1.19516 / 출력 $4.18306 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -17418,12 +17430,12 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "research": 0.007066023755097965,
-    "writing": 0.008705527776232937,
-    "cheap": 0.028815948695504173,
-    "agent": 0.007762959412109673
+    "research": 0.006554938618049824,
+    "cheap": 0.028428305621040862,
+    "writing": 0.008695155271803619,
+    "agent": 0.007492193642567528
    },
-   "spend_total": 0.14979187950601539,
+   "spend_total": 0.1450126455039019,
    "spend_slug": "z-ai/glm-5-3-flash",
    "spend_key": "z-ai/glm-5-3-flash",
    "ko": "Zhipu (GLM)의 범용 모델. 컨텍스트 1M 토큰. 입력 $0.29943 / 출력 $1.04801 (100만 토큰당). 추론·비전·PDF·도구 호출 지원. 저렴한 가격이 장점입니다. 100만 토큰 문서를 통째로 넣을 수 있습니다.",
@@ -17463,12 +17475,12 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "research": 0.007066023755097965,
-    "writing": 0.008705527776232937,
-    "cheap": 0.028815948695504173,
-    "agent": 0.007762959412109673
+    "research": 0.006554938618049824,
+    "cheap": 0.028428305621040862,
+    "writing": 0.008695155271803619,
+    "agent": 0.007492193642567528
    },
-   "spend_total": 0.14979187950601539,
+   "spend_total": 0.1450126455039019,
    "spend_slug": "z-ai/glm-5-3-flash",
    "spend_key": "z-ai/glm-5-3-flash",
    "ko": "Zhipu (GLM)의 범용 모델. 컨텍스트 1M 토큰. 입력 $0.29879 / 출력 $1.04577 (100만 토큰당). 오픈웨이트로 자체 서버 설치가 가능합니다. 추론·비전·PDF·도구 호출 지원.",
@@ -17508,17 +17520,17 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "research": 0.007066023755097965,
-    "writing": 0.008705527776232937,
-    "cheap": 0.028815948695504173,
-    "agent": 0.007762959412109673
+    "research": 0.006554938618049824,
+    "cheap": 0.028428305621040862,
+    "writing": 0.008695155271803619,
+    "agent": 0.007492193642567528
    },
-   "spend_total": 0.14979187950601539,
+   "spend_total": 0.1450126455039019,
    "spend_slug": "z-ai/glm-5-3-flash",
    "spend_key": "z-ai/glm-5-3-flash",
-   "pop": 8420000000000,
-   "pop_rank": 5,
-   "pop_chg": "-41%",
+   "pop": 7730000000000,
+   "pop_rank": 6,
+   "pop_chg": "-43%",
    "pop_name": "GLM 5.3 Flash",
    "ko": "GLM-5.3 계열의 저가·고속 버전. 코딩과 에이전트를 대량으로 돌릴 때.",
    "ko_hl": "코딩",
@@ -17564,12 +17576,12 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "coding": 0.037576279931705314,
-    "writing": 0.01821809014772394,
-    "research": 0.025578776610731217,
-    "agent": 0.006205096219936149
+    "coding": 0.036245599351989614,
+    "writing": 0.01821436024813557,
+    "research": 0.018248394306514103,
+    "agent": 0.005850570672517672
    },
-   "spend_total": 0.47969233195786076,
+   "spend_total": 0.4279589972895357,
    "spend_slug": "z-ai/glm-5-3",
    "spend_key": "z-ai/glm-5-3",
    "ko": "장시간 코딩·에이전트·복잡한 프로젝트 수행을 겨냥한 GLM 플래그십. 오픈웨이트.",
@@ -17617,9 +17629,9 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "writing": 0.014837841791128514
+    "writing": 0.014850765601774903
    },
-   "spend_total": 0.04706515742384302,
+   "spend_total": 0.04691667967646244,
    "spend_slug": "z-ai/glm-5-2",
    "spend_key": "z-ai/glm-5-2",
    "ko": "Zhipu (GLM)의 범용 모델. 컨텍스트 1M 토큰. 입력 $1.19516 / 출력 $4.18306 (100만 토큰당). 오픈웨이트로 자체 서버 설치가 가능합니다. 추론·도구 호출 지원.",
@@ -17738,13 +17750,13 @@
    "image_out": false,
    "video_out": false,
    "spend": {
-    "coding": 0.031011380747244962,
-    "research": 0.008761967098436487,
-    "agent": 0.015625501768161906,
-    "cheap": 0.0219377480681613,
-    "writing": 0.021961532230914026
+    "coding": 0.03165531294520868,
+    "research": 0.008903460175444917,
+    "agent": 0.015351507372105482,
+    "cheap": 0.02203739342016502,
+    "writing": 0.021956327555581853
    },
-   "spend_total": 0.42645364633091876,
+   "spend_total": 0.43029903907162237,
    "spend_slug": "z-ai/glm-5-4",
    "spend_key": "z-ai/glm-5-4",
    "ko": "Zhipu (GLM)의 범용 모델. 컨텍스트 203K 토큰. 입력 $0.59758 / 출력 $2.68911 (100만 토큰당). 오픈웨이트로 자체 서버 설치가 가능합니다. 추론·도구 호출 지원.",
@@ -18215,9 +18227,9 @@
    "audio_out": false,
    "image_out": false,
    "video_out": false,
-   "pop": 18000000000000,
+   "pop": 17700000000000,
    "pop_rank": 10,
-   "pop_chg": "-5%",
+   "pop_chg": "-9%",
    "pop_name": "MiniMax M3.1 Flash",
    "ko": "100만 컨텍스트에 사고 깊이를 조절할 수 있는 멀티모달 코딩 모델. 오픈웨이트.",
    "ko_hl": "오픈웨이트",
@@ -19903,135 +19915,135 @@
    {
     "slug": "claude-opus-5.5-20260921",
     "name": "Claude Opus 5.5",
-    "share": 0.2697941622533502
+    "share": 0.2696982969417383
    },
    {
     "slug": "kimi-k3.1-pro-20261023",
     "name": "Kimi K3.1 Pro",
-    "share": 0.129133649925705
+    "share": 0.12923019943354977
    },
    {
     "slug": "gemini-4-neon-20261118",
     "name": "Gemini 4 Neon",
-    "share": 0.12247974750912559
+    "share": 0.12411903740225483
    },
    {
     "slug": "claude-fable-5.2-20261109",
     "name": "Claude Fable 5.2",
-    "share": 0.09801523212600369
+    "share": 0.0975872070134804
    },
    {
     "slug": "deepseek-v4.1-flash-20261017",
     "name": "DeepSeek V4.1 Flash",
-    "share": 0.07731711992134299
+    "share": 0.07589786998038953
    }
   ],
   "research": [
    {
     "slug": "claude-opus-5.5-20260921",
     "name": "Claude Opus 5.5",
-    "share": 0.2441269974252699
+    "share": 0.2416816659269281
    },
    {
     "slug": "kimi-k3.1-pro-20261023",
     "name": "Kimi K3.1 Pro",
-    "share": 0.17221776095478258
+    "share": 0.1720354072912071
    },
    {
     "slug": "gemini-4-neon-20261118",
     "name": "Gemini 4 Neon",
-    "share": 0.13982252921797672
+    "share": 0.14112981136275252
    },
    {
     "slug": "claude-sonnet-5.5-20260928",
     "name": "Claude Sonnet 5.5",
-    "share": 0.1097117707842752
+    "share": 0.10968932284258877
    },
    {
     "slug": "claude-fable-5.2-20261109",
     "name": "Claude Fable 5.2",
-    "share": 0.07314714984697525
+    "share": 0.07326173953223002
    }
   ],
   "cheap": [
    {
     "slug": "claude-opus-5.5-20260921",
     "name": "Claude Opus 5.5",
-    "share": 0.19224592652137729
+    "share": 0.19222788869526794
    },
    {
     "slug": "gemini-4-neon-20261118",
     "name": "Gemini 4 Neon",
-    "share": 0.11032491943116811
+    "share": 0.11051202665948204
    },
    {
     "slug": "kimi-k3.1-pro-20261023",
     "name": "Kimi K3.1 Pro",
-    "share": 0.10795518104634833
+    "share": 0.10958579288681808
    },
    {
     "slug": "claude-sonnet-5.5-20260928",
     "name": "Claude Sonnet 5.5",
-    "share": 0.1075487300510869
+    "share": 0.10856177794706892
    },
    {
     "slug": "deepseek-v4.1-flash-20261017",
     "name": "DeepSeek V4.1 Flash",
-    "share": 0.09345830950939732
+    "share": 0.09205262447818852
    }
   ],
   "writing": [
    {
     "slug": "claude-opus-5.5-20260921",
     "name": "Claude Opus 5.5",
-    "share": 0.18703235256983927
+    "share": 0.18844197631389714
    },
    {
     "slug": "kimi-k3.1-pro-20261023",
     "name": "Kimi K3.1 Pro",
-    "share": 0.1116111197606236
+    "share": 0.11043000393352972
    },
    {
     "slug": "claude-sonnet-5.5-20260928",
     "name": "Claude Sonnet 5.5",
-    "share": 0.09503472122800705
+    "share": 0.09539926931358415
+   },
+   {
+    "slug": "gemini-4-neon-20261118",
+    "name": "Gemini 4 Neon",
+    "share": 0.08955613964959928
    },
    {
     "slug": "gemini-3.8-flash-20260902",
     "name": "Gemini 3.8 Flash",
-    "share": 0.08464351304409627
-   },
-   {
-    "slug": "gemini-4-argon-20261013",
-    "name": "Gemini 4 Argon",
-    "share": 0.08262343353669695
+    "share": 0.08391384244178236
    }
   ],
   "agent": [
    {
     "slug": "claude-opus-5.5-20260921",
     "name": "Claude Opus 5.5",
-    "share": 0.3407691698924817
+    "share": 0.34105634727515405
    },
    {
     "slug": "claude-sonnet-5.5-20260928",
     "name": "Claude Sonnet 5.5",
-    "share": 0.13479686663610557
+    "share": 0.13480533913582157
    },
    {
     "slug": "gemini-4-neon-20261118",
     "name": "Gemini 4 Neon",
-    "share": 0.10848341717501207
+    "share": 0.11127248225942214
    },
    {
     "slug": "kimi-k3.1-pro-20261023",
     "name": "Kimi K3.1 Pro",
-    "share": 0.07686216867216888
+    "share": 0.07745997567395549
    },
    {
     "slug": "deepseek-v4.1-flash-20261017",
     "name": "DeepSeek V4.1 Flash",
-    "share": 0.061432356047030276
+    "share": 0.05976993057352181
    }
   ]
  },
